@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2025 - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose</p>
+        <h1>2025</h1>
+        <p class='description'>Daily Dose Monographic Images I wish you all a beautiful new year. Cassini is a table lamp made in collaboration with Wonder Cabinet, a space for art production and cultural development in Bethlehem. The lamp is carved from a single block of Naqab, a local stone, and is produced by Local Industries, a Palestinian network. It is standing on a modular coffee table by Leonard Kadid, made from the same stone. The lamp will be available soon and part of the proceeds will be donated to help Palestine. Please don&#x27;t hesitate to reply to this email if you are interested. @localindustries @wonder.cabinet</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/924f4108-68b5-f4cd-5c8e-1ff691ad5300.jpg" alt="2025 image 1" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>1 image</span>
+    </footer>
+</body>
+</html>

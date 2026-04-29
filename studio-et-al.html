@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Studio Et al. - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1930</p>
+        <h1>Studio Et al.</h1>
+        <p class='description'>Daily Dose Monographic Images 1930 | Studio Et al. Very careful projects by Studio Et al. in Norway. Photography by Willem Pab, Magnus Nordstrand, Ole Ekker. Thanks to Willem Pab.</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e4c71c7b-c4b8-f22c-8443-aa22d10f9a2d.jpeg" alt="Studio Et al. image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a22d37d8-2d56-14d1-5096-3a54e337381c.jpeg" alt="Studio Et al. image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/402cb9f6-e780-83a7-1ab9-1ad8f03add2e.jpeg" alt="Studio Et al. image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/275ebd63-47e4-7014-d2d7-aa2b8ce5778c.png" alt="Studio Et al. image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/46ae5f2e-3a56-8135-29d0-3680bc1028a8.jpeg" alt="Studio Et al. image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/66e8de2b-f1c7-ecc3-f7be-2d25f10ac63c.jpeg" alt="Studio Et al. image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b4f97256-e1a5-5b24-96e4-ab8115d6b205.jpeg" alt="Studio Et al. image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1188f957-f126-77a5-d149-e87897961608.png" alt="Studio Et al. image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a7e3e27e-027a-12f5-3b0c-a446cf6333b9.jpeg" alt="Studio Et al. image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6f471bdd-dd5e-9753-a538-37bd7ed09f52.png" alt="Studio Et al. image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4a5df819-29ea-fe3d-2cc2-eaec20ab3135.png" alt="Studio Et al. image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/cbfec793-befe-2bee-31e3-42be6f11c1cd.jpeg" alt="Studio Et al. image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f46ab8c8-a639-9285-745a-97074f3aa03c.jpeg" alt="Studio Et al. image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a1739a3f-0e99-a718-0c3d-92011d503d17.jpeg" alt="Studio Et al. image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1367cf12-974b-4229-e8ea-8bd9d6f25819.jpeg" alt="Studio Et al. image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9a92a3a6-5c55-e64f-6952-9cdea7387b1b.jpeg" alt="Studio Et al. image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e8c45e4e-6f5f-45dd-82e9-8bd684bdacb9.jpeg" alt="Studio Et al. image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7b812412-cbc4-66fd-9588-9fa63826cfba.png" alt="Studio Et al. image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9e372422-1615-7180-b47b-95cc132dcd67.png" alt="Studio Et al. image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/4b1ff596-f546-d622-4965-ccd134d53a2f.jpeg" alt="Studio Et al. image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/cd3946c5-7b14-3cff-d887-3b54cc7c5daf.jpeg" alt="Studio Et al. image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/63a2042f-f2ce-8bd4-465e-66b835ca673b.jpeg" alt="Studio Et al. image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/991d9e60-97df-af21-9c73-488f772a5a5b.jpeg" alt="Studio Et al. image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9ae9e161-cbf9-18d7-2b48-2cd24f3eb427.png" alt="Studio Et al. image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/541adf5e-6a4d-e116-b57f-29c33e5798c0.png" alt="Studio Et al. image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/018ec9cb-c342-cc31-aa49-92692c567fc4.jpeg" alt="Studio Et al. image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6bdada64-25f4-20e9-be0e-b417be0faa7c.jpeg" alt="Studio Et al. image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0b0a10da-9e92-7e75-6ced-1ae9631c7336.jpeg" alt="Studio Et al. image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1d1478c5-e6d4-eab6-9ed3-2d748816137e.jpeg" alt="Studio Et al. image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/07546466-6325-644a-b167-8c41417b0309.jpeg" alt="Studio Et al. image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8342b5ad-451e-c4ee-679e-3c5ead04142a.jpeg" alt="Studio Et al. image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/74211a51-f026-d781-c062-e107d6a28885.jpeg" alt="Studio Et al. image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/94d2b0ca-6361-7e2a-f50d-8f435910533e.jpeg" alt="Studio Et al. image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/118b5747-232e-6f67-4312-2dc05ed7207f.jpeg" alt="Studio Et al. image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f505b936-0840-e77e-eb16-52801cfccdb6.jpeg" alt="Studio Et al. image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5eed259d-bc91-3b9e-1962-d0c16105e40d.jpeg" alt="Studio Et al. image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2cd5d2eb-9f89-4a66-b000-643d142c5602.png" alt="Studio Et al. image 37" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/f789ba16-f7e8-ea76-a806-7fc356a30c19.jpeg" alt="Studio Et al. image 38" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0bd186a5-fcda-d119-6052-ef315c5ad7c6.jpeg" alt="Studio Et al. image 39" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/70105f09-bd6d-abab-6c47-35829df3972a.png" alt="Studio Et al. image 40" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/facf8151-2e0b-27b1-e814-6e6ace653f69.jpeg" alt="Studio Et al. image 41" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/79ace643-3b7c-4fbb-6bf3-16e7f17ff24d.jpeg" alt="Studio Et al. image 42" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/2eb307d1-a344-8598-bc99-e218a93727af.jpeg" alt="Studio Et al. image 43" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0b866b65-11fa-dfe6-a958-0eb88f3f82d1.jpeg" alt="Studio Et al. image 44" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/102eae8a-8b04-9ff0-d426-33f2c59a8803.jpeg" alt="Studio Et al. image 45" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/b6018aca-760f-af1e-8116-661f2c6820de.jpeg" alt="Studio Et al. image 46" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8ad8b75d-bceb-14ed-9e50-4814e6cae979.jpeg" alt="Studio Et al. image 47" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0519a680-e3c9-0815-35c2-22cf6a6f6b8c.jpeg" alt="Studio Et al. image 48" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a090e21e-48a5-5d4f-4b95-a8bd6dc2454b.jpeg" alt="Studio Et al. image 49" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/30b280a8-dc10-6e29-8877-8aafefdc334b.jpeg" alt="Studio Et al. image 50" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3bf23e34-e368-7281-4c4e-3290afc0980e.jpeg" alt="Studio Et al. image 51" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/b0b2c7c9-387b-a094-b0da-2d237788a72f.jpeg" alt="Studio Et al. image 52" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/81946406-e805-9b6f-379e-0e21e6f78367.jpeg" alt="Studio Et al. image 53" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5c99d041-73a0-c1ea-bd24-aec64e65bd53.jpeg" alt="Studio Et al. image 54" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a7a02954-0895-a516-6fb6-58764227f40a.jpeg" alt="Studio Et al. image 55" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c1da2d79-1a49-9c34-31d9-a8ca01f9d46f.jpeg" alt="Studio Et al. image 56" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/04c944ca-31bf-4285-8ac2-000a2e27cc7f.jpeg" alt="Studio Et al. image 57" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1a0c7511-f803-acb3-2eb1-b33c91a4261a.jpeg" alt="Studio Et al. image 58" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/4b83f471-dc21-878f-e0ab-057f9791e03c.jpeg" alt="Studio Et al. image 59" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2e4ba94d-c7c8-4303-748a-7132ce63cec8.png" alt="Studio Et al. image 60" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0c93cff3-8707-bc74-c5ac-13bb9d3e6740.gif" alt="Studio Et al. image 61" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>61 images</span>
+    </footer>
+</body>
+</html>

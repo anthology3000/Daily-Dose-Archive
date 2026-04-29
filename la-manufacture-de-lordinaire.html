@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Manufacture de l’Ordinaire - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1781</p>
+        <h1>La Manufacture de l’Ordinaire</h1>
+        <p class='description'>Daily Dose Monographic Images 1781 | La Manufacture de l’Ordinaire Photography by Salem Mostefaoui, LMO. Thanks to Cédric Libert.</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e7174948-4778-0d72-1799-a01c66dc22e6.jpeg" alt="La Manufacture de l’Ordinaire image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/eb3d5d81-8bd9-e957-734a-b8ea78accdcf.jpeg" alt="La Manufacture de l’Ordinaire image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5b38f5e6-0380-7e8b-f8ae-7ad8b6344ebb.jpeg" alt="La Manufacture de l’Ordinaire image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2866bbb8-6ee2-f1e3-cd54-451b1bac521a.jpeg" alt="La Manufacture de l’Ordinaire image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2a6ed015-d6bc-b0c3-2529-ae8ed332ed69.jpeg" alt="La Manufacture de l’Ordinaire image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c2bb8428-cc21-9dd7-2fd3-02e73951e67c.jpeg" alt="La Manufacture de l’Ordinaire image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e8af64b9-d688-5b87-4c20-150670da16fa.jpeg" alt="La Manufacture de l’Ordinaire image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/136fa8bf-e82f-0db6-d066-bbe275bea52a.jpg" alt="La Manufacture de l’Ordinaire image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3067a3da-c73a-11d3-1657-f80a7b73b6a8.jpeg" alt="La Manufacture de l’Ordinaire image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f26cdb0e-b320-e640-afd4-bda713206e99.jpeg" alt="La Manufacture de l’Ordinaire image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4d688c4f-9039-1705-a7c7-7ecc42385c3c.jpeg" alt="La Manufacture de l’Ordinaire image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a8ce5bde-83a0-614f-c468-9484e5e1febe.jpeg" alt="La Manufacture de l’Ordinaire image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9ca460db-f8e3-7533-7c58-debc442d1e72.jpeg" alt="La Manufacture de l’Ordinaire image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2475a1d2-a232-b929-8a52-e4161b7d24c9.jpeg" alt="La Manufacture de l’Ordinaire image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/01a5c3e2-7231-aca3-5103-691b65cea499.jpeg" alt="La Manufacture de l’Ordinaire image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9be2e748-b6b7-bceb-9272-6235720c9d4b.jpeg" alt="La Manufacture de l’Ordinaire image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/cea63ba6-490c-ce71-57e0-6f91f3d304b0.jpg" alt="La Manufacture de l’Ordinaire image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0c029823-4016-1577-56e1-dbf54a25e9e9.jpeg" alt="La Manufacture de l’Ordinaire image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e00525e2-b07c-3d11-34e6-dc021eb965a5.jpeg" alt="La Manufacture de l’Ordinaire image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/dabe4928-0ee0-70a9-254c-e729c9293460.jpeg" alt="La Manufacture de l’Ordinaire image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1402d04a-6b23-4114-8bab-e945ea5fc0ea.jpeg" alt="La Manufacture de l’Ordinaire image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/766dbcf8-007a-c57a-c29b-05195344d9e8.jpeg" alt="La Manufacture de l’Ordinaire image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/40c9849e-e8d1-9cc5-67c4-9615ace3d0ae.jpeg" alt="La Manufacture de l’Ordinaire image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/587b6854-1dc0-c7c7-9d81-e727c70e62ae.jpeg" alt="La Manufacture de l’Ordinaire image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c49eba69-3951-5e4a-e2ba-ff5a05abae7e.jpeg" alt="La Manufacture de l’Ordinaire image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f9970119-9522-92ca-2636-5a5f02820803.jpg" alt="La Manufacture de l’Ordinaire image 26" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>26 images</span>
+    </footer>
+</body>
+</html>

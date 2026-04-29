@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ciro Miguel - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1766</p>
+        <h1>Ciro Miguel</h1>
+        <p class='description'>From the Daily Dose architecture newsletter by Raphael Kadid. Daily Dose 1766</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/7b60e391-24ed-91a1-c2de-aa27e68f67fa.jpeg" alt="Ciro Miguel image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/aabdbc65-3cdf-a027-a2bb-c0b2852b0b80.jpeg" alt="Ciro Miguel image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/79100e6d-8ab0-b94d-1efa-ad478db26a84.jpeg" alt="Ciro Miguel image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/bbd90f8e-0764-1b5a-2994-b6a85473d917.jpeg" alt="Ciro Miguel image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/8684b3d3-15d8-c817-a2cd-82b3479ae5ce.jpeg" alt="Ciro Miguel image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/eb17cf76-d6f4-9723-109d-259f1f63439a.jpeg" alt="Ciro Miguel image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2a03dd78-5658-a16d-8437-da40ce0ebe1c.jpeg" alt="Ciro Miguel image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/87707450-7c1b-1e86-3670-b4dd7fc7b59b.jpeg" alt="Ciro Miguel image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/a466d749-65c9-c271-0018-29329a76f1ef.jpeg" alt="Ciro Miguel image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/bca5316b-ade5-1a94-b9ac-a21676952a62.jpeg" alt="Ciro Miguel image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/de592a74-670e-e71d-8fd7-f7e7e7215691.jpeg" alt="Ciro Miguel image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6c32add3-2d4f-da8a-7d32-58d9d0f08c86.jpeg" alt="Ciro Miguel image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/54b0ba57-085a-e844-b963-f55f773bfd1d.jpeg" alt="Ciro Miguel image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/57b30794-05a6-4bcd-37c1-43af6c6163d0.jpeg" alt="Ciro Miguel image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/da4d08a6-5a40-14d6-6d97-07b4ef6d9d10.jpeg" alt="Ciro Miguel image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/da1f29c0-7722-3147-bd16-9f291912dec9.jpeg" alt="Ciro Miguel image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e0646a09-eb1f-a44d-7d89-9c6ec8e67407.jpeg" alt="Ciro Miguel image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f7b630b9-22bf-7bd8-6193-8337884d38e6.jpeg" alt="Ciro Miguel image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5e669bba-94e8-d072-5458-6964433572e9.jpeg" alt="Ciro Miguel image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3972e272-bc86-9bac-2c2d-58cf6804e767.jpeg" alt="Ciro Miguel image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/521a4194-16b4-f602-2764-ed16ed0d8e9b.jpeg" alt="Ciro Miguel image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/948da4a8-7a83-c6f0-43e0-de15c347fcd3.jpeg" alt="Ciro Miguel image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/27d9d7ac-da08-2cb5-a93b-8b89f34ffd5c.jpeg" alt="Ciro Miguel image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/933964bd-ade7-b06f-39d0-d0abbdb8b3ff.jpeg" alt="Ciro Miguel image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7d7b88ca-6d30-ac49-0402-c1683325f9db.jpeg" alt="Ciro Miguel image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/aa2f0d9f-9089-3be0-2f54-60321dd9d23b.jpeg" alt="Ciro Miguel image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/689721a5-532b-1740-d301-25f0275657e1.jpeg" alt="Ciro Miguel image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1ebd8ed6-3ef2-d590-c5c6-357a3f441c87.jpeg" alt="Ciro Miguel image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7ac2af6b-7c67-a98c-f3ac-1747ae1b93b7.jpeg" alt="Ciro Miguel image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a87a8d59-341c-3cde-3172-97d643379f40.jpeg" alt="Ciro Miguel image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e95e81a9-4174-7469-c091-d40b977a641d.jpeg" alt="Ciro Miguel image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/a8b00738-cb87-f247-4908-94081eab0c9d.jpeg" alt="Ciro Miguel image 32" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>32 images</span>
+    </footer>
+</body>
+</html>

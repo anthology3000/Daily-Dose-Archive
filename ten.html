@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TEN - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1331</p>
+        <h1>TEN</h1>
+        <p class='description'>From the Daily Dose architecture newsletter by Raphael Kadid. Daily Dose 1331</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/cdb74fac-538a-41f5-bb1e-bc952898cb02.jpg" alt="TEN image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/fa93ea20-caf5-47a8-a793-5c7c96479c4d.jpg" alt="TEN image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/20c67e75-82a2-428d-855a-59e6d3da8916.jpg" alt="TEN image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/51abcf10-2fb2-4008-9772-d93865644b8a.jpg" alt="TEN image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/17f0ff0e-3e3f-4cc5-9e25-89e9ccb3c7a3.jpg" alt="TEN image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/41ed4269-d7da-4768-83f4-3a3682de85b2.jpg" alt="TEN image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/d0bf4b17-2bf0-4fb7-b472-cf3345eb427d.jpg" alt="TEN image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f218d6f9-812c-41cd-9f31-9362d4f442b3.jpg" alt="TEN image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b69f2726-cd14-4ffc-bd54-ca1a283fcaa6.jpg" alt="TEN image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c1d31531-bb5e-4a7b-a464-015d99ba0fe9.jpg" alt="TEN image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/29ea0989-0212-4fc6-b94d-2dff2d9dc87c.jpg" alt="TEN image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8e3a7ecf-4506-4f0a-93e3-73a0e144c099.jpg" alt="TEN image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/f3e21042-152c-4376-a803-954737d59c55.jpg" alt="TEN image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/34cb8c68-03e0-477a-a73e-d20a3da213d8.jpg" alt="TEN image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/758071f8-c048-4c5f-b64a-fe3c600a4cb1.jpg" alt="TEN image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ffa784d3-e949-4556-9b20-0eac1f49fbff.jpg" alt="TEN image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3d17ab4d-ff9b-4e1f-86f3-7d6dbe932d7d.jpg" alt="TEN image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7b05ba18-c892-44d2-94ec-624a857333ef.jpg" alt="TEN image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f8fa9cef-2ced-4bc8-8d61-746d013fda75.jpg" alt="TEN image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8cf9ed9b-dc11-41ac-917d-8d90b4ffbf7e.jpg" alt="TEN image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3c700549-7a3b-46e3-b5c6-f899dd38d872.jpg" alt="TEN image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2a7a6d06-c53d-4aef-9254-df2eb1aa6ae4.jpg" alt="TEN image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5f4bfd17-0509-47be-97dc-47a1c4b4a66a.jpg" alt="TEN image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c523cf63-ce6e-4c9b-b1ea-b6843683f6d8.jpg" alt="TEN image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/70a70600-cf7a-44f7-a2d8-9648344b49a0.jpg" alt="TEN image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d6513f27-f23b-4b40-844d-2e3455ba2d9b.jpg" alt="TEN image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/77154980-e78d-46dd-8be4-ee4ff233d214.jpg" alt="TEN image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d9d95ece-267d-4d1e-9965-589a04bcc2cc.gif" alt="TEN image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/c18a251c-f611-4a4f-b870-cdebf08e453f.jpg" alt="TEN image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/15f3ab46-23e7-4dc3-ad3d-a87b1fa4ad31.jpg" alt="TEN image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/9dea0fe9-a9a9-4a55-abbb-ec4f34019cf3.jpg" alt="TEN image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e4e6db9a-b98f-4103-949f-99c38720a8e4.jpg" alt="TEN image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/73efc77b-97f7-4731-9896-a3002ea50799.jpg" alt="TEN image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/ef620734-ba7a-408c-97ff-d79b5b73732e.jpg" alt="TEN image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/ee2f0e76-c0c3-47ef-9277-234a37ab07d0.jpg" alt="TEN image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/28145e4d-e608-4198-b2fc-85de97672730.jpg" alt="TEN image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/8369e898-e1e1-492f-8e3f-0885c0de8313.jpg" alt="TEN image 37" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f9415f35-ac02-4b59-b309-d4013e1539c6.jpg" alt="TEN image 38" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2b36a971-d688-4ba8-9ad6-b472984e0947.jpg" alt="TEN image 39" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9038d36c-d78d-40d4-a70c-72e00f76e411.jpg" alt="TEN image 40" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>40 images</span>
+    </footer>
+</body>
+</html>

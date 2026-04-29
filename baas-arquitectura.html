@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Baas Arquitectura - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1824</p>
+        <h1>Baas Arquitectura</h1>
+        <p class='description'>Daily Dose Monographic Images 1824 | Baas Arquitectura Photography by Adrià Goula, Gregori Civera, Jesús Arenas.</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/57b94022-14bd-6086-bfae-2b087bc540e9.jpeg" alt="Baas Arquitectura image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/402aa064-e452-69fa-14f2-92862135d9f2.jpeg" alt="Baas Arquitectura image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f97e1ea4-558a-b01c-3281-eec4ce6a7886.jpeg" alt="Baas Arquitectura image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f047251b-a40f-1518-5999-a8dac81b69b6.jpg" alt="Baas Arquitectura image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3bfd63e3-b7af-7196-ba6c-a72f26ae99e8.jpg" alt="Baas Arquitectura image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e7b3b992-09cb-89a4-a5fb-4cf62cdb918d.jpg" alt="Baas Arquitectura image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/87aafdec-b053-ea15-7543-a51b681d2be1.jpg" alt="Baas Arquitectura image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/34e18d03-ad9d-f5f1-6ffe-94e30617982b.jpeg" alt="Baas Arquitectura image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c5999742-7d9f-d9de-ebd6-af34b62895ee.jpg" alt="Baas Arquitectura image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/579484fe-bcab-e297-6ab1-6c32bcb0bc43.jpg" alt="Baas Arquitectura image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7b73e71a-928a-5ff0-52b8-060f2bfe7688.jpeg" alt="Baas Arquitectura image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d83dbbf8-e495-9a0b-800b-5ff3d5452e3f.jpeg" alt="Baas Arquitectura image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d0f02ca4-882a-e250-42f4-78ddd15792e3.jpg" alt="Baas Arquitectura image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/404b04b6-aff8-4553-2090-46c0a1d6e5af.jpg" alt="Baas Arquitectura image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a429a53c-8f3c-e638-a5bc-4fe450024e65.jpg" alt="Baas Arquitectura image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8f818177-bba3-31d9-c086-d426e6f7df4c.jpg" alt="Baas Arquitectura image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7a5c4935-d020-2171-8cc0-bc4e3ababbc3.jpg" alt="Baas Arquitectura image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ae56d314-1241-b13b-e355-a1ece25a7c3d.jpg" alt="Baas Arquitectura image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/33c269a1-be69-d2f9-3cd0-3b9c7fe82d80.jpg" alt="Baas Arquitectura image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1444968c-022e-d10c-7042-031b880042b9.jpg" alt="Baas Arquitectura image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a1be524c-1232-9005-71ce-9b687e34927d.jpg" alt="Baas Arquitectura image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/71e578a7-b037-749e-49dc-121adbd5e5a9.jpg" alt="Baas Arquitectura image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/058675ff-6883-5e73-f28b-818c70957bc0.jpg" alt="Baas Arquitectura image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/aa446a90-6238-9bc4-d3b0-9e14b04d0eae.jpg" alt="Baas Arquitectura image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/cfc487ea-2d0d-a61e-e958-373eb11c04dd.jpg" alt="Baas Arquitectura image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a9019a81-3aee-0572-d983-4c2d87d293af.jpg" alt="Baas Arquitectura image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0e74611e-584b-c7b6-6bce-2cfca5412372.jpg" alt="Baas Arquitectura image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/524c8b05-752f-3b87-c495-39c7b6ee97e7.jpg" alt="Baas Arquitectura image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/abe49f90-a4b5-e66d-0732-fd92904cce22.jpg" alt="Baas Arquitectura image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/080ed4dc-4c5f-ed48-c451-dac42d54399d.jpg" alt="Baas Arquitectura image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a6c1d931-6463-3c1d-e1c9-265f68fc2416.jpg" alt="Baas Arquitectura image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a87a9df8-a686-1196-02b5-db039fb4e17a.jpg" alt="Baas Arquitectura image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7ee1a270-9415-a70a-68c3-92ac391149f2.jpg" alt="Baas Arquitectura image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e1c1a13a-8b14-5566-d3fd-06ef96eeb1da.jpg" alt="Baas Arquitectura image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/43be67ef-4ef6-c32b-935a-8789375b5bd8.jpg" alt="Baas Arquitectura image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a86c1f9c-b31a-3675-28be-b9b3dac9a66f.jpg" alt="Baas Arquitectura image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e07ce643-0738-25e8-6c35-59b399aeba96.jpg" alt="Baas Arquitectura image 37" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0dd0aa1a-3bde-59b7-7ad6-fa75eec6629d.jpg" alt="Baas Arquitectura image 38" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/46792254-bba3-1695-c476-810ec0f18a23.jpg" alt="Baas Arquitectura image 39" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a83db61f-74a0-0c6d-cad2-40fb907cdf12.jpg" alt="Baas Arquitectura image 40" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/df6485ae-a853-8e05-b6a9-2ca44149e822.jpg" alt="Baas Arquitectura image 41" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/24bc6f69-5a0f-bfea-d5f3-5809f83a9236.jpg" alt="Baas Arquitectura image 42" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a79faa7c-2c0f-7121-7b8c-dbcf928b08f4.jpg" alt="Baas Arquitectura image 43" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/27470eb4-5c37-bb57-2f18-68c1d240d6c9.jpg" alt="Baas Arquitectura image 44" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/43308124-003c-3607-4253-e48f3ef89585.jpg" alt="Baas Arquitectura image 45" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e3fcc6a8-d967-7aeb-b680-2a8434439602.jpg" alt="Baas Arquitectura image 46" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/26003333-72b3-0b2a-2643-80a3358fbf92.jpg" alt="Baas Arquitectura image 47" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4e2f04ae-52d3-1deb-6377-55b7832b6d4f.jpg" alt="Baas Arquitectura image 48" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/aa3e0c02-95fe-64a1-33af-9cb613eeb7e8.jpg" alt="Baas Arquitectura image 49" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e088d4ac-c63f-cfb2-811a-082cb5e20294.jpg" alt="Baas Arquitectura image 50" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/60fbdd14-aece-e4d0-7fdf-73c1c95049fe.jpg" alt="Baas Arquitectura image 51" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>51 images</span>
+    </footer>
+</body>
+</html>

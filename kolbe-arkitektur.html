@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kolbe Arkitektur - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1906</p>
+        <h1>Kolbe Arkitektur</h1>
+        <p class='description'>Daily Dose Monographic Images 1906 | Kolbe Arkitektur Projects in collaboration with Per Nadén. Photography by Per Nadén.</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9721002d-6817-1475-2e42-bb23760578c7.jpeg" alt="Kolbe Arkitektur image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9eea5eb6-dfba-5048-c1e6-3cb527af08e8.jpeg" alt="Kolbe Arkitektur image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/8c7470d8-4a72-52da-8117-aed1676892cb.jpeg" alt="Kolbe Arkitektur image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0905ab4c-0917-2566-5c2f-0d11828ffa71.jpeg" alt="Kolbe Arkitektur image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d18613c7-c287-92f8-09bd-5baae57a7f70.jpeg" alt="Kolbe Arkitektur image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/833fc2b7-6535-89f3-7b5c-3a5be85db2fb.jpeg" alt="Kolbe Arkitektur image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d0e2a542-de0b-2045-66e7-7562c8d00137.jpeg" alt="Kolbe Arkitektur image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ea7aa9c7-c608-f2cc-bcb2-2dcb922a6bff.jpeg" alt="Kolbe Arkitektur image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c6d01f42-caa8-607c-32b3-e9cd8038069d.jpeg" alt="Kolbe Arkitektur image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/70f08621-5e7a-fa54-6de0-da9b1c97bae7.jpeg" alt="Kolbe Arkitektur image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ec6a03ff-bbe0-98ab-0b42-67e2a454d8c6.gif" alt="Kolbe Arkitektur image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1197c293-9885-f024-4bd8-0e3d46a5e3db.jpeg" alt="Kolbe Arkitektur image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/fcf2db20-88f3-60ab-3406-ece09504df89.jpeg" alt="Kolbe Arkitektur image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7d051e95-1e5c-6657-460e-4b78a52a2b12.jpeg" alt="Kolbe Arkitektur image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/48452a2f-eabc-41d6-ac7f-9e913bd7d920.jpeg" alt="Kolbe Arkitektur image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7db0ce25-b650-c6de-d546-e631c54f1849.jpeg" alt="Kolbe Arkitektur image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/bc11fbbc-25c8-9d47-0005-7de22c1cdeec.jpeg" alt="Kolbe Arkitektur image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8d7ec8d1-e1d8-2324-2bca-94f9e74a5e0e.jpeg" alt="Kolbe Arkitektur image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ed70aca9-f290-1d54-0e61-d72de4fbf0b0.jpeg" alt="Kolbe Arkitektur image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/352128a0-7396-1f48-e3bd-696350f751e5.jpeg" alt="Kolbe Arkitektur image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/17ed5285-0aa9-670e-6d82-ac9e2806e3be.jpeg" alt="Kolbe Arkitektur image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b287eebb-cee9-5c15-a662-0cca92cd6874.jpeg" alt="Kolbe Arkitektur image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/fe2b231f-a41b-9baf-0342-29d6f8779aeb.jpeg" alt="Kolbe Arkitektur image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/fb775521-4629-74c1-758b-2dc500fb7019.jpeg" alt="Kolbe Arkitektur image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6687224d-934e-9304-2d7c-7946ce0bdf38.jpeg" alt="Kolbe Arkitektur image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/877246be-192e-5f82-c90a-deea3c37d73b.jpeg" alt="Kolbe Arkitektur image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4a95b34e-c095-4e88-cf56-5e630f1637a9.jpeg" alt="Kolbe Arkitektur image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/912ddc7f-08f6-1a1a-62af-259c27163eae.jpeg" alt="Kolbe Arkitektur image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/811bafd5-4108-0d58-3667-71e806a1eddd.jpeg" alt="Kolbe Arkitektur image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/fc215324-e1d8-308b-f5c8-80241c76aa3b.jpeg" alt="Kolbe Arkitektur image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/dc0c0f95-7d09-6289-44d4-a342bf535bf6.jpeg" alt="Kolbe Arkitektur image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b90508ad-7a2a-2381-1e9c-3068fd1fa968.jpeg" alt="Kolbe Arkitektur image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f870605b-5734-aa10-39f4-a25ef373a382.jpeg" alt="Kolbe Arkitektur image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/98aee9a2-41bd-62a6-5a2c-36f57563955e.jpeg" alt="Kolbe Arkitektur image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d7edd34c-f6d8-093e-0f8b-5fc1b96851e5.jpeg" alt="Kolbe Arkitektur image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/5bd77916-5785-b19b-2647-f82c4b24dbff.jpeg" alt="Kolbe Arkitektur image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/64761b3c-c022-496b-b2bd-b2b846ae86fa.jpeg" alt="Kolbe Arkitektur image 37" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>37 images</span>
+    </footer>
+</body>
+</html>

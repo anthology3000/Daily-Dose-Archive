@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ursa - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1311</p>
+        <h1>Ursa</h1>
+        <p class='description'>Daily Dose From now to your death 1311 | Ursa - Monumentos acidentais Thanks to Vittoria Marelli .</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/f512e3d0-93f0-460e-9971-8d2484bf40e8.jpg" alt="Ursa image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/6c253c24-ca77-4399-830e-96989903d8c5.jpg" alt="Ursa image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/a8068010-8938-4302-a6fc-398977b871b2.jpg" alt="Ursa image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/4a984a94-06ef-4037-9ea4-ca5261933418.jpg" alt="Ursa image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/0d26d918-e5ae-42bd-88a4-82507ba56b68.jpg" alt="Ursa image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/afbcad6a-b3e9-4ec5-8915-fec76f1cfc30.jpg" alt="Ursa image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/d73e79a5-0669-4274-b075-0af6d0285a48.jpg" alt="Ursa image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/2942ce20-d431-4973-a9fe-9fc6a44295d3.jpg" alt="Ursa image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/9d29725c-18f9-44a2-bb94-58a35ef61449.jpg" alt="Ursa image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/1c4f6066-8885-4d25-a2e8-39cfc7efc1c5.jpg" alt="Ursa image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/e509b9be-9dd7-442a-a086-536864e611b6.jpg" alt="Ursa image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/9ca7b1ab-c184-447e-b38b-8fd58bc1c6f4.jpg" alt="Ursa image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/40dc7a8c-5d63-4fd8-84ae-cc1f37fb1168.jpg" alt="Ursa image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/6c8f9b7c-47fa-43cc-ba51-8de51e0725cf.jpg" alt="Ursa image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/ba57284c-1436-4f1c-af41-b3f3dec6f846.jpg" alt="Ursa image 15" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>15 images</span>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>daily dose - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose</p>
+        <h1>daily dose</h1>
+        <p class='description'>Daily Dose From now to your death 1302 | Atelier Branco - Casa Biblioteca Again, solo project exception, in the name of outstanding architectural coherence, Casa Biblioteca by Pep Pons and Matteo Arnone .</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/23cb321e-26a0-414f-b904-592065985070.jpg" alt="daily dose image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/4d6a4c10-8909-4cc4-a91e-233eb429f305.jpg" alt="daily dose image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/84c5d384-11cc-4802-9ac4-e63359f3a05e.jpg" alt="daily dose image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/a836ae8d-798a-4221-8aab-9931fbb80815.jpg" alt="daily dose image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/f4eaf8a7-d01d-4964-b3b9-82adf839893d.jpg" alt="daily dose image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/721c489f-9eb6-40a5-85e6-3b45c741a86e.jpg" alt="daily dose image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/2cf71f73-b85f-41a7-93fa-50d109e5e94e.jpg" alt="daily dose image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/7a3cb518-9652-4ca5-a021-8e48a4130815.jpg" alt="daily dose image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/a80637a9-87bd-4967-b2d5-d9de258281a6.jpg" alt="daily dose image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/07bd7838-9844-46f4-b4b3-5a85b4a59d31.jpg" alt="daily dose image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/d8010c3c-fbda-4eaa-bbdc-0298c32e7fff.jpg" alt="daily dose image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/0fa61dde-ba5d-4e0d-a7ed-a148bfefdbf6.jpg" alt="daily dose image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/45724047-bdd3-4cd8-9535-c55b2b56f269.jpg" alt="daily dose image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/d96a16b6-eda3-4788-8ea8-4b50d80e4922.jpg" alt="daily dose image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/bf0b63b0-ce11-4eb4-86bb-554d8962ff45.jpg" alt="daily dose image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/bb98a25f-9934-4b25-9b65-723e408a0af7.jpg" alt="daily dose image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/6539845c-e1b8-43f9-8f77-6d901dea5785.jpg" alt="daily dose image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/b655cc8f-4de1-4f1f-95cd-741c549ef65f.jpg" alt="daily dose image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/8d42376a-7d0f-44c8-b540-63b39e06480b.jpg" alt="daily dose image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/863ab067-0a8e-4a30-936a-c726b3f46552.jpg" alt="daily dose image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/9cc64588-934d-4c9a-8993-ed61d909f7d6.jpg" alt="daily dose image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/589726c0-2074-4e3c-9458-b78d9ae0339b.jpg" alt="daily dose image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/1f5ad8ed-ada1-4a37-b24b-2872699daec8.jpg" alt="daily dose image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/8191ae0c-a034-4c96-bdde-6746982c35fc.jpg" alt="daily dose image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/65ddb926-3145-448e-a83e-141e03cd0910.jpg" alt="daily dose image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/fa28d1be-00db-4896-b39b-6b2a73655ee2.png" alt="daily dose image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/19daf456-c539-4907-83dd-ee96ae2a9fe5.jpg" alt="daily dose image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/76487645-9549-4635-977c-15bff140c9e7.jpg" alt="daily dose image 28" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>28 images</span>
+    </footer>
+</body>
+</html>

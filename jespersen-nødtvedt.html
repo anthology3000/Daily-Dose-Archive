@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jespersen Nødtvedt - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1823</p>
+        <h1>Jespersen Nødtvedt</h1>
+        <p class='description'>From the Daily Dose architecture newsletter by Raphael Kadid. Daily Dose 1823</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/866ffbf1-cd56-e17a-d3bd-8c2f91617037.jpeg" alt="Jespersen Nødtvedt image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0aaf8fa2-6b52-7ae8-6e9b-635ee07298bd.jpeg" alt="Jespersen Nødtvedt image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/dbc176a7-bdd7-30e5-c265-26378814cfdf.jpeg" alt="Jespersen Nødtvedt image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a638557b-7308-d384-ad9f-0555f496e515.jpeg" alt="Jespersen Nødtvedt image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1d164c1f-be2b-518c-f310-db3be6b342f6.jpeg" alt="Jespersen Nødtvedt image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e2505ffb-9b97-ffbb-7288-b79c5e494034.jpeg" alt="Jespersen Nødtvedt image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c0bf46c6-4252-5e94-5829-1fcda3583550.jpeg" alt="Jespersen Nødtvedt image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a8e14455-bc78-16f4-498b-b227515be318.jpeg" alt="Jespersen Nødtvedt image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/205ad8ba-1c83-3b46-7315-83fe7d967426.jpeg" alt="Jespersen Nødtvedt image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8b5f271b-873e-00b0-ff62-be026a8d874f.jpeg" alt="Jespersen Nødtvedt image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1634bb88-78f4-6ee5-208a-fceabcd80259.jpeg" alt="Jespersen Nødtvedt image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/33d12e02-3d65-b7ec-5de0-02ca91972307.jpeg" alt="Jespersen Nødtvedt image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/08c5e247-e3b7-c580-ab13-ad155e345924.jpeg" alt="Jespersen Nødtvedt image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/27048ad9-f0f3-a451-0aeb-368c774a67eb.jpeg" alt="Jespersen Nødtvedt image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b82bf53a-720b-57f9-b622-720a6b7b1b68.jpeg" alt="Jespersen Nødtvedt image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5cf618c5-f249-0997-c270-102ad0dbcb92.jpeg" alt="Jespersen Nødtvedt image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/10985120-bdc6-3102-7d69-495b711a7741.jpeg" alt="Jespersen Nødtvedt image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/0c107874-c0b1-f768-8a4b-ca16371f8a10.jpg" alt="Jespersen Nødtvedt image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/c3f81692-723c-ed37-2343-dddcb166930a.jpeg" alt="Jespersen Nødtvedt image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1c5ae986-3e9a-1623-d2ef-d6cbc6ddaa2a.jpeg" alt="Jespersen Nødtvedt image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0302292e-e708-0809-9ede-352ba7eb811c.jpeg" alt="Jespersen Nødtvedt image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/89bb696d-aaad-c7ce-2704-aef280a991a7.jpeg" alt="Jespersen Nødtvedt image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c053898a-fb56-c7f9-4721-5797d02d72fc.jpeg" alt="Jespersen Nødtvedt image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/900e2028-43f9-acc1-f01f-edf1bacaa5b2.jpeg" alt="Jespersen Nødtvedt image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8492d31d-984f-7d6c-a132-b94fa8877cf6.jpeg" alt="Jespersen Nødtvedt image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9c470736-3281-e183-b991-7ca885c4754d.jpeg" alt="Jespersen Nødtvedt image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4fc6720a-1a3b-f243-989e-d10281f64fa7.jpeg" alt="Jespersen Nødtvedt image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/61c18a42-abe1-4bc3-2024-1d00f035a9a3.jpeg" alt="Jespersen Nødtvedt image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/74873285-3605-b8e5-997a-f37da50a269d.jpeg" alt="Jespersen Nødtvedt image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5ee08e15-73f2-129d-b019-900842c04571.jpeg" alt="Jespersen Nødtvedt image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ac31f613-37b0-d44c-51cc-cd5848efd64e.jpeg" alt="Jespersen Nødtvedt image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a49c5b91-4122-5cbc-a5d3-17c44f0479c4.jpeg" alt="Jespersen Nødtvedt image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/367efd59-c9aa-196e-630d-36e9c31cb6dc.jpeg" alt="Jespersen Nødtvedt image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/06bbe091-d467-b389-6e97-bcf4b1e842ea.jpeg" alt="Jespersen Nødtvedt image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/39280120-4d5c-a42c-9984-441a86fb8e4d.jpeg" alt="Jespersen Nødtvedt image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/57761a84-c11b-2648-1ce5-2b06eea5e30d.jpeg" alt="Jespersen Nødtvedt image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d9c54ce8-d975-0ee8-f712-4bdfec0a31c1.jpeg" alt="Jespersen Nødtvedt image 37" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/38843046-7ef6-4430-cd84-e95e9c1b8bb5.jpeg" alt="Jespersen Nødtvedt image 38" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5bd4cee0-dc77-63b1-5f7c-64bbd5ab5284.jpeg" alt="Jespersen Nødtvedt image 39" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/1132db63-e1c9-b62f-1b43-934937e65687.jpeg" alt="Jespersen Nødtvedt image 40" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7356a41e-ffae-be7c-d024-5b90eee19308.jpeg" alt="Jespersen Nødtvedt image 41" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/935ed1fe-5e8d-8002-543a-80e98d2b8358.jpeg" alt="Jespersen Nødtvedt image 42" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/07096811-9c95-8cc7-95e5-a551b0460066.jpeg" alt="Jespersen Nødtvedt image 43" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8720ad17-1338-7278-13b0-7bb218fddbae.jpeg" alt="Jespersen Nødtvedt image 44" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>44 images</span>
+    </footer>
+</body>
+</html>

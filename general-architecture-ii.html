@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>General Architecture - II - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1889</p>
+        <h1>General Architecture - II</h1>
+        <p class='description'>Daily Dose Monographic Images 1889 | General Architecture - II Last project in collaboration with Kod Arkitekter. Photography by Mikael Olsson, Johan Dehlin, Sören Vilks, Marius Grootveld, Åke E:son Lindman.</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/9ad87951-8f61-ba12-7e2b-785685ec9d72.jpeg" alt="General Architecture - II image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1100c59c-23c8-b22b-3cf8-c0d42af1c451.jpeg" alt="General Architecture - II image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2ec5e9f2-e6a7-e236-7d63-dfec6e948f8e.jpeg" alt="General Architecture - II image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/332f3ecb-8653-cca5-6fca-7d07dac70b58.jpeg" alt="General Architecture - II image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ce65b942-a27b-d771-36bb-29c107957f79.jpeg" alt="General Architecture - II image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/948683ee-20cb-5ee5-ade0-863cb7eb1199.jpeg" alt="General Architecture - II image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/bfedd62d-225e-0741-20e4-f9ee3f051b34.jpeg" alt="General Architecture - II image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/98b38309-a2c5-5ef8-91ea-4e04c7544c43.jpeg" alt="General Architecture - II image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ba3f799b-8943-6426-e245-a096019f72a5.jpeg" alt="General Architecture - II image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f17c6965-ddd5-e545-abe1-82a69684f616.jpeg" alt="General Architecture - II image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a917f44e-f253-e992-b022-d50e8bf59d37.jpeg" alt="General Architecture - II image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/598e8e6d-f9f2-ad96-3785-cfb044169344.jpeg" alt="General Architecture - II image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/770f6fa2-7711-dc98-796e-12d546b598ab.jpeg" alt="General Architecture - II image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f6e0fb2d-cac6-a415-0da2-e38f91a42274.jpeg" alt="General Architecture - II image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/352bfa50-b35b-b3ec-978b-2d8e42e466aa.jpg" alt="General Architecture - II image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/2b0a152d-7e08-ead6-2e5a-a9bc36fe1aea.jpeg" alt="General Architecture - II image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3461c52d-a4f3-3e97-39c4-7a5c3c05bb9a.jpeg" alt="General Architecture - II image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2560e94d-3d66-2828-6cc5-ff700c6a355e.jpeg" alt="General Architecture - II image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d06fba92-7413-807f-0a8f-b4bb7c5a30ce.jpeg" alt="General Architecture - II image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/a5e5f40c-4b3f-a014-c037-3b20fab4d296.jpeg" alt="General Architecture - II image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/076e2b63-29c5-7e33-fdb2-ce41db46f9de.jpeg" alt="General Architecture - II image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c5efaca6-e551-3dce-d3e3-28c45c009f41.jpg" alt="General Architecture - II image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f59f5895-8954-40ba-60f2-534800ae82e9.jpeg" alt="General Architecture - II image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5db61831-6b19-f72d-a34f-0afeb1905d09.jpeg" alt="General Architecture - II image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8ec15f3e-16c7-1efe-42be-9e70d23508ff.jpeg" alt="General Architecture - II image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6b58e641-e013-1e6e-6aed-0c021086a77f.jpeg" alt="General Architecture - II image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7c00247d-b09a-4eeb-34b9-3a7320111d8c.jpeg" alt="General Architecture - II image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/10bd8ecc-1f7f-d08b-dd57-c1668084694b.jpeg" alt="General Architecture - II image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5a1df401-2a21-1b59-7805-84535a4b71b4.jpeg" alt="General Architecture - II image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/26fa6a07-40c6-0686-17ce-4b163e98aee9.jpeg" alt="General Architecture - II image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d8f4f16b-4641-e039-cb02-ad9a647ae044.jpeg" alt="General Architecture - II image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9248747d-9c73-29fe-ad59-a948c70f8ada.jpeg" alt="General Architecture - II image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/dcaa6442-1100-3d20-0e8a-f11af1fd6eda.jpeg" alt="General Architecture - II image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7750ade2-2e7b-0d18-550b-34a408024647.jpeg" alt="General Architecture - II image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0f8a823b-dd01-14fe-f82a-e34a1f3b79d6.jpeg" alt="General Architecture - II image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c61e482e-a889-0adc-9876-76ebc3ed9a66.jpg" alt="General Architecture - II image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/42c98065-f8e4-390a-98c1-ad4d9a802e7f.jpg" alt="General Architecture - II image 37" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4e794dae-8abb-7984-5eb7-691fe10e1121.jpg" alt="General Architecture - II image 38" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/37e6e472-19de-78d7-14db-556e7b7acd62.jpeg" alt="General Architecture - II image 39" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/4132d68a-4f8c-baba-66a2-ab37ffe82e63.jpeg" alt="General Architecture - II image 40" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/56fc7d5a-bd27-5b5b-668c-3c6ec8be63a5.jpeg" alt="General Architecture - II image 41" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/0179e974-99fc-4e1e-e63c-e8ac1d1716bd.jpeg" alt="General Architecture - II image 42" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4d3ff354-0e89-92b0-ecb7-ed591b4ee5d8.jpeg" alt="General Architecture - II image 43" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5ad19254-2cfc-7ae4-dc56-d8955a13cfae.jpeg" alt="General Architecture - II image 44" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c11d2766-d8c0-500c-b413-77aadad2f0a2.jpeg" alt="General Architecture - II image 45" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/dcf2599d-4d80-9f9a-fa55-4a486037ec5f.jpeg" alt="General Architecture - II image 46" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7cb9a58a-1731-fed7-8b04-ac3cc209aedb.jpeg" alt="General Architecture - II image 47" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f4369489-dcef-1d36-9afb-2548a3dfecdb.jpeg" alt="General Architecture - II image 48" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/77698520-e934-9ad5-9da6-55e95d51088d.jpeg" alt="General Architecture - II image 49" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>49 images</span>
+    </footer>
+</body>
+</html>

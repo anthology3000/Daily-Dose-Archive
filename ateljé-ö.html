@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ateljé Ö - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1764</p>
+        <h1>Ateljé Ö</h1>
+        <p class='description'>Daily Dose Monographic Images 1764 | Ateljé Ö Photography by Erik Lefvander, Martin Brusewitz, Andy Liffner.</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5a545aff-36e2-3929-2eff-4f1ac72aaf40.jpeg" alt="Ateljé Ö image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ee958933-bd08-3788-f6b3-5a26ff5bb32c.jpeg" alt="Ateljé Ö image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6657dab6-5f7d-12b6-23fc-17172f614694.jpeg" alt="Ateljé Ö image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/58e22613-30c9-9c79-e25e-50860474c419.jpeg" alt="Ateljé Ö image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/567ead23-51a1-9d1b-77ab-86bdcd9e89b9.jpeg" alt="Ateljé Ö image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0cb0a180-abd3-3aed-5ff8-35eb5b6073c5.jpeg" alt="Ateljé Ö image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8bdcb319-4a1c-da0e-2ed9-76659fe8bac3.jpeg" alt="Ateljé Ö image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/265679fa-a861-919c-0522-61763bc38ab8.jpeg" alt="Ateljé Ö image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/55713594-9c63-d620-ef5d-5ec67be5b768.jpeg" alt="Ateljé Ö image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/227e8b72-ebdb-07ba-5949-56c6eda2f90c.jpeg" alt="Ateljé Ö image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/94ef677a-8a66-7a12-3fd2-1f99c8c54ffc.jpeg" alt="Ateljé Ö image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/074be02e-5b6b-b263-6148-ec069e95300c.jpeg" alt="Ateljé Ö image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b207de27-2328-cb31-17cb-0bc557402cbe.jpeg" alt="Ateljé Ö image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d57fd5cb-92b3-acde-dfed-92399a144ee2.jpeg" alt="Ateljé Ö image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7783987e-27d1-dfea-b442-e8628042510c.jpeg" alt="Ateljé Ö image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/15f55b24-2c70-d70e-3d2f-4dd2240277d0.jpeg" alt="Ateljé Ö image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4b214405-afbb-adf6-c7c6-9841b69ed2ed.jpeg" alt="Ateljé Ö image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1aa3d9ae-c8a0-f1b5-d2c0-a2a24b667ab1.jpeg" alt="Ateljé Ö image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/87e6e8d9-dda4-67ca-3bce-de4f1d206aea.jpeg" alt="Ateljé Ö image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/32ec40db-de1e-70b8-eb20-3bc64652e322.jpeg" alt="Ateljé Ö image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a410773f-c0ca-152a-c278-9df6247313f9.jpeg" alt="Ateljé Ö image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d7533ae2-1183-405c-29b0-3b8b42ba9f71.jpeg" alt="Ateljé Ö image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/68b9ff0d-d5ec-e916-bb20-80dcc11845fa.jpeg" alt="Ateljé Ö image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a1ca8de8-1833-ac99-2b6e-de7caf1b9510.jpeg" alt="Ateljé Ö image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/84d98b2a-2c01-12fa-9036-d16329890674.jpeg" alt="Ateljé Ö image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c29cb340-a7bb-fbf2-d874-7fb4962e5f34.jpeg" alt="Ateljé Ö image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8bfe5217-472d-d3c7-ad1e-d65fe24bce26.jpeg" alt="Ateljé Ö image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ecae773c-79d2-9749-288e-dd6334d95b68.jpeg" alt="Ateljé Ö image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f0cef51d-623b-0676-23ed-bf0b0b3fe894.jpeg" alt="Ateljé Ö image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6f7f9994-b255-2a02-62a7-ea65bf680815.jpeg" alt="Ateljé Ö image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f621aa95-59c3-6111-5555-7f7871799060.jpeg" alt="Ateljé Ö image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/22736060-3c6b-e345-386f-cf7b53946238.jpeg" alt="Ateljé Ö image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0fda87d8-2ebf-837c-1d5a-ec7b9bd086e1.jpeg" alt="Ateljé Ö image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1354e420-10d2-b734-08b8-f3b8bab14769.jpeg" alt="Ateljé Ö image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b328dd3c-cf44-e297-f9cf-2eda42570e94.jpeg" alt="Ateljé Ö image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6dee995f-b53a-e2a6-1eaa-2f2bcc12a90e.jpeg" alt="Ateljé Ö image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d518633b-768f-0db8-f1d6-ee80ecf0f0f0.jpeg" alt="Ateljé Ö image 37" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3f90136c-1268-b0b0-7962-41d5250242db.jpeg" alt="Ateljé Ö image 38" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6abe96be-cde7-a6b7-dfa8-26254d37ff43.jpeg" alt="Ateljé Ö image 39" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/dae3f108-1fc1-b14e-9de0-27cb7975c6e7.jpeg" alt="Ateljé Ö image 40" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/98c24450-572d-eb42-e224-df51cdfa1f03.jpeg" alt="Ateljé Ö image 41" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2340ebff-3001-a3f1-e41a-01488806a1d3.jpeg" alt="Ateljé Ö image 42" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d08c878a-f438-6d9c-2cc7-321e159716b4.jpeg" alt="Ateljé Ö image 43" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/32cfd71b-3d40-a8f7-73d1-b05c175c23ed.jpeg" alt="Ateljé Ö image 44" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c807bc8a-67a5-9bd0-65d0-9c0d854a07a6.jpeg" alt="Ateljé Ö image 45" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/274bddf0-b5e0-8846-8452-9c988c72b21b.jpeg" alt="Ateljé Ö image 46" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d2ef6487-9298-d01e-0abc-4dc5a77fae52.jpeg" alt="Ateljé Ö image 47" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/cef42ae1-8689-c384-2fdb-61f256dfe4ce.jpeg" alt="Ateljé Ö image 48" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>48 images</span>
+    </footer>
+</body>
+</html>

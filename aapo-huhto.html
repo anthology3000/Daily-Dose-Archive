@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aapo Huhto - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1317</p>
+        <h1>Aapo Huhto</h1>
+        <p class='description'>Daily Dose From now to your death 1317 | Aapo Huhto - Block &quot;The corporate centers of Manhattan are a maze of concrete canyons. Midday, shafts of light penetrate the narrow corridors and the stark light illuminates the figures that move in and out of the shadows. The tall buildings cast long shadows, but also shelter unseen activities. We may not know what goes on inside the buildings, but we can see what happens on the streets, where the activities spill out, and those involved move from place to place or go simply home. From the narratives of Kafka to bleak the megapolis of Blade Runner , the city has long been a stage to imagine and rehearse states of alienation. Drawn from photographs shot in midtown Manhattan and the financial district in 2014 and 2015, Aapo Huhta’s Block presents ...</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/0a9498ac-a2e3-44cc-9619-2074266525a5.jpg" alt="Aapo Huhto image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/f53e2181-5cd9-46a8-bb05-cfba0f318c0a.jpg" alt="Aapo Huhto image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/c535da56-a979-4b13-ba18-7ca58f6acfd4.jpg" alt="Aapo Huhto image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/39a19359-2ef8-4fc7-b22b-cd98c60ab9c1.jpg" alt="Aapo Huhto image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/a88a7f74-5c87-4004-b9ce-eb04878254fd.jpg" alt="Aapo Huhto image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/b54df2c4-6b9f-40f9-8725-07761c11612d.jpg" alt="Aapo Huhto image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/43d58d80-9508-4c9c-8821-f8ef829f83b9.jpg" alt="Aapo Huhto image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/a12e7a47-5160-4540-98cf-6aa3a2b7b036.jpg" alt="Aapo Huhto image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/df72f6db-2829-4321-ae27-d9f42006c048.jpg" alt="Aapo Huhto image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/388cef4f-d706-4ca6-acfa-cc10d7b7f048.jpg" alt="Aapo Huhto image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/8ffd0181-653c-4ce2-8b23-4738d44ac525.jpg" alt="Aapo Huhto image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/52b7bea6-772a-44df-b58f-bb3075bd86c0.jpg" alt="Aapo Huhto image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/8686f247-158e-45f1-a708-bd64c348229f.jpg" alt="Aapo Huhto image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/d752c281-e1a8-4751-b239-fbcc8b6bab45.jpg" alt="Aapo Huhto image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/06e70735-ea0e-4b44-88fd-9df07e21ee1e.jpg" alt="Aapo Huhto image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/2ea463fd-79d4-4e1a-9375-a07eb58b6d69.jpg" alt="Aapo Huhto image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/13e0a21c-fbee-435f-9720-dfad53690ba1.jpg" alt="Aapo Huhto image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/a0d77dda-9366-43c6-94ce-0c1bda218904.jpg" alt="Aapo Huhto image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/4012aee1-f10d-4e22-bfce-c892940398c2.jpg" alt="Aapo Huhto image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/5faa2cc9-9318-426b-8640-81bbf3c85d82.jpg" alt="Aapo Huhto image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/5935d70b-8e9e-4bf8-81e0-cdf0c9b152c9.jpg" alt="Aapo Huhto image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/b087eb3b-9093-4c08-9700-698923a37524.jpg" alt="Aapo Huhto image 22" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>22 images</span>
+    </footer>
+</body>
+</html>

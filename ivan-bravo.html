@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ivan Bravo - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1812</p>
+        <h1>Ivan Bravo</h1>
+        <p class='description'>Daily Dose Monographic Images 1812 | Ivan Bravo Photography by Marcos Zegers, Bruno Giliberto, Aryeh Kornfeld.</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c56c3a79-e8f9-6778-b2a0-fc317b00b397.jpeg" alt="Ivan Bravo image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ff9747c4-4ed8-aa3c-87ab-8bd89d686343.jpeg" alt="Ivan Bravo image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3d21272b-29f8-72f7-c038-5083d9541379.jpeg" alt="Ivan Bravo image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/df1fcff8-ea0e-d776-cc71-3c7c511eac6b.jpeg" alt="Ivan Bravo image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/e02eef92-5e54-733f-047a-aa324fab6fc4.jpeg" alt="Ivan Bravo image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/ba0ba3c2-09bb-5de6-340b-2050614eed50.jpeg" alt="Ivan Bravo image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/2e023266-4f20-4cef-ba04-ee81fc9b101c.jpeg" alt="Ivan Bravo image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/540aeef6-10ed-5fe8-73ae-21eb05f4b62a.jpeg" alt="Ivan Bravo image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3ea9359c-cefc-d216-e09a-26144684ab16.jpeg" alt="Ivan Bravo image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/87716b58-faff-9c4c-d4f9-94f64339b319.jpeg" alt="Ivan Bravo image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3f4a6065-5f31-b618-9481-37caf52d537c.png" alt="Ivan Bravo image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a289927c-69bd-2670-ccd7-cda8b3ac8b76.png" alt="Ivan Bravo image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/71c0e0b2-637f-a41e-ea69-d884ad050307.jpeg" alt="Ivan Bravo image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/2bf70576-24fa-5a69-b890-876d49a41501.jpeg" alt="Ivan Bravo image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/12c078a4-c08e-3668-3884-102701be92e6.jpeg" alt="Ivan Bravo image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/e9c27ade-1115-9e2c-e8fd-572c942eaff3.jpeg" alt="Ivan Bravo image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0e80b7d4-1191-81c2-9b6f-860f4b7493f4.jpeg" alt="Ivan Bravo image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a4ddb8f9-c5e4-33b8-7194-412c8d1aaf72.jpeg" alt="Ivan Bravo image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/81d6045d-5990-d89b-e6bd-9dce3ff1f89b.jpeg" alt="Ivan Bravo image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/bd2e6266-d926-678c-1219-5d9d6242bf30.jpeg" alt="Ivan Bravo image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/85db9a23-a225-c3e0-5704-374a1213cbcb.png" alt="Ivan Bravo image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0f5c4d65-5509-fda4-3bdb-6c6a35b5a7ad.png" alt="Ivan Bravo image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/47bbccdb-fd00-9735-888f-1361c2e77f54.png" alt="Ivan Bravo image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/4d99567d-571c-301b-a5e2-a45d9d6828a2.jpeg" alt="Ivan Bravo image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9c618a7d-1b69-60fa-3e52-c43f949ca16b.jpeg" alt="Ivan Bravo image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/3e5bf119-760f-8471-11af-abc63d21db4e.jpeg" alt="Ivan Bravo image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a4543ef0-4192-585f-0470-e65d9d59290e.jpeg" alt="Ivan Bravo image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/30b6e4ff-c73e-5a23-c837-f1547ee1f51a.jpeg" alt="Ivan Bravo image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c1423863-f26c-f80d-722a-0e94a524d93c.png" alt="Ivan Bravo image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/07ae0362-d054-60f5-7d8d-fb74198f5745.png" alt="Ivan Bravo image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/56240343-031d-0af9-dda0-2d641a9aeac5.png" alt="Ivan Bravo image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/95acf00b-b6ff-74b7-f88d-f38d1ed511de.png" alt="Ivan Bravo image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b87b32eb-342b-2cea-d859-8fc5d3071353.png" alt="Ivan Bravo image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/36f59103-231a-b962-7b61-cecdbd400bef.jpeg" alt="Ivan Bravo image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/c074bdd4-0c21-658d-7ce2-a309706fc105.jpeg" alt="Ivan Bravo image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/193d5325-0380-0e66-5ecd-3b607ee245c5.jpeg" alt="Ivan Bravo image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/240ed0a3-39d2-e1a6-5ef5-f94a1889b638.jpeg" alt="Ivan Bravo image 37" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f25da0f2-2944-6ab3-7b7c-3809be7abf47.png" alt="Ivan Bravo image 38" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/cb8529cc-0ffc-65db-f75f-0177378f222a.jpeg" alt="Ivan Bravo image 39" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/26f46ded-ed65-ebe3-e2b4-f34444203df3.jpeg" alt="Ivan Bravo image 40" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4e3d7dca-b4e5-093f-5be6-29f8bdc24269.jpg" alt="Ivan Bravo image 41" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/39861b39-db19-4a7a-33db-b55a045ed858.png" alt="Ivan Bravo image 42" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c6783c40-b8fd-17bf-fc46-3665c0d4fb22.png" alt="Ivan Bravo image 43" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5f67f298-2c46-8518-2df3-edb68a0d26bd.png" alt="Ivan Bravo image 44" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7ce40169-af0f-ba59-f7e9-780b5cc8ecfe.png" alt="Ivan Bravo image 45" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>45 images</span>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daniela Spector - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1322</p>
+        <h1>Daniela Spector</h1>
+        <p class='description'>From the Daily Dose architecture newsletter by Raphael Kadid. Daily Dose 1322</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/636c0dd9-f63e-46c1-b1e9-d22b7b16cc3e.jpg" alt="Daniela Spector image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/2ca37e7e-d2ac-4cc7-b1e5-778aedf80445.jpg" alt="Daniela Spector image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/f82f15b3-4b88-48f0-941a-d4e3e741c6bf.jpg" alt="Daniela Spector image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/06b38d78-4c39-4411-a7c7-776f7f9a58b5.jpg" alt="Daniela Spector image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/a722a5fe-9efd-4126-88ca-eed4f1efdfee.jpg" alt="Daniela Spector image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/c13f0846-a24e-4ded-8c25-54dfe588b9ef.jpg" alt="Daniela Spector image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/184e92e0-3ebf-4534-aa66-660a337cdc71.jpg" alt="Daniela Spector image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/8ef13eff-61cc-487b-82f5-75e5cce9c0f5.jpg" alt="Daniela Spector image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/290cfa68-2973-43dc-8d42-fef76ffe1045.jpg" alt="Daniela Spector image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/ff66f3d2-4c72-45cb-ba4a-2c0595f8eb9a.jpg" alt="Daniela Spector image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/7fe83bed-f51e-4498-a4e8-cdeb8183116d.jpg" alt="Daniela Spector image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/4577bcd1-f2ea-43eb-bb02-a64d8a462477.jpg" alt="Daniela Spector image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/ab797658-4fe1-4fb3-a3be-c07ea782e47c.jpg" alt="Daniela Spector image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/42daa4bd-a849-4b19-b461-7d01993757f2.jpg" alt="Daniela Spector image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/96153dc5-1915-458a-a7c3-73dea6222ee2.jpg" alt="Daniela Spector image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/08493c2b-d7d0-4020-bde6-8a567e1124dd.jpg" alt="Daniela Spector image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/342783b1-61df-401e-9a22-0dd134bcb055.jpg" alt="Daniela Spector image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/c29159c2-4b62-4263-944c-e46c6b0585d8.jpg" alt="Daniela Spector image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/e78f24c0-1ebd-4eab-8893-40315a4d328c.jpg" alt="Daniela Spector image 19" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>19 images</span>
+    </footer>
+</body>
+</html>

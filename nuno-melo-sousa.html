@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nuno Melo Sousa - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1893</p>
+        <h1>Nuno Melo Sousa</h1>
+        <p class='description'>Daily Dose Monographic Images 1893 | Nuno Melo Sousa Photography by José Campos, Tiago Casanova. First project&#x27;s renders by OKdraw.</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/1019858f-8085-5b06-4b5e-ab3f5a24265b.jpeg" alt="Nuno Melo Sousa image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/21621b53-48de-4d37-e20a-ef07a1b0d333.jpeg" alt="Nuno Melo Sousa image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/dded846f-fb51-6e8b-6cc3-6173491f1221.jpeg" alt="Nuno Melo Sousa image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/06a52911-26d4-5a03-2aac-8f396960be34.jpeg" alt="Nuno Melo Sousa image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/eff55a7b-72b5-29f9-766c-362a912a28ba.png" alt="Nuno Melo Sousa image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4dd7140e-f55a-cbbd-0354-47c3a999f697.jpeg" alt="Nuno Melo Sousa image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ca054217-dcae-87e1-9e84-8e51843c1d53.jpeg" alt="Nuno Melo Sousa image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6c0c02cd-9374-424b-b0b6-19a99b3f4aa7.jpeg" alt="Nuno Melo Sousa image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/036bc5cd-c8a1-1fb7-2d51-51b1b2578d95.jpeg" alt="Nuno Melo Sousa image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f30ad93b-007a-6976-a2b1-f40647e611c2.jpeg" alt="Nuno Melo Sousa image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ffd7c16b-3ba2-6d8b-0a5c-1248970641a2.png" alt="Nuno Melo Sousa image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/134fa99b-0f1a-4b77-11e2-fb8957568e0a.jpeg" alt="Nuno Melo Sousa image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/cd83ee1e-feea-21eb-d6ab-cf22fc7d978a.jpeg" alt="Nuno Melo Sousa image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/194f0e2e-d692-3283-2ee6-6b01c0bf8b7a.jpeg" alt="Nuno Melo Sousa image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4027fa84-17dd-0848-da20-64531b62ae27.jpeg" alt="Nuno Melo Sousa image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2c4c9449-335c-59ef-3fe4-f3b5ddf36ae5.jpeg" alt="Nuno Melo Sousa image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/64320d88-c644-d099-ae8b-219fe99ea8ce.jpeg" alt="Nuno Melo Sousa image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f8e92628-c861-0e0a-0d7c-739d6b4d165b.jpeg" alt="Nuno Melo Sousa image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/cb05a36a-ee44-6c38-b954-c64d026bb24e.jpeg" alt="Nuno Melo Sousa image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7d2832f2-e92e-5f5e-807a-fd9df70be2ab.jpeg" alt="Nuno Melo Sousa image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5792a34e-2f93-4424-f82a-f4dad69a1a59.jpeg" alt="Nuno Melo Sousa image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4e6af92f-3416-21eb-a59d-1e681f9ada83.jpeg" alt="Nuno Melo Sousa image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/17cd7593-bbfc-95db-a943-b932f6cd4066.jpeg" alt="Nuno Melo Sousa image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9e020d4e-5c2f-814c-94ff-35ee7e807b44.png" alt="Nuno Melo Sousa image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f60db2a9-a50b-fd47-b19a-7d3336d97adc.jpeg" alt="Nuno Melo Sousa image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/694214c1-542c-5f0c-698f-6004328ce1aa.jpeg" alt="Nuno Melo Sousa image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9087c709-4a52-bdec-df16-eef43adbaff1.jpeg" alt="Nuno Melo Sousa image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/273aa214-f76d-7515-8a48-6d4eaf3f776b.jpeg" alt="Nuno Melo Sousa image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3bad9452-a118-1ecf-eda2-9929a40f3abf.jpeg" alt="Nuno Melo Sousa image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/312a55d7-f73a-94e6-1e86-734910780fcf.jpeg" alt="Nuno Melo Sousa image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/cb3cca86-b3ac-5da1-c967-bbc96c31d7ac.jpeg" alt="Nuno Melo Sousa image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9a271272-fb13-2636-cec6-0b7a23d44a7d.jpeg" alt="Nuno Melo Sousa image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ded66f27-a43e-f5ea-58eb-6834d8843892.jpeg" alt="Nuno Melo Sousa image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a171c900-8869-2a86-b4d4-1d9786f88c8b.jpeg" alt="Nuno Melo Sousa image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/02765ae8-1a87-eb48-47d4-5de6e393c421.jpeg" alt="Nuno Melo Sousa image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/207ca4cf-deff-e8c5-bcac-7aa5486c22ee.jpeg" alt="Nuno Melo Sousa image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8655bc7f-b86b-52c3-4cbe-7ef56ee2c9ae.jpeg" alt="Nuno Melo Sousa image 37" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d1210ba5-61b2-4f59-a653-60ee1332d060.jpeg" alt="Nuno Melo Sousa image 38" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/20ad7952-c4f9-6878-82c0-5978b9d2de92.jpeg" alt="Nuno Melo Sousa image 39" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/511ff9a8-b972-6380-c6bd-072e69170a7b.jpeg" alt="Nuno Melo Sousa image 40" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e43d5c3b-dbf0-137e-a88d-bbcb6c70cc44.jpeg" alt="Nuno Melo Sousa image 41" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/68384224-5df8-a5f6-f496-b2b35af33320.jpeg" alt="Nuno Melo Sousa image 42" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d0816cc9-4836-df10-ca89-d58ddf8dea0f.jpeg" alt="Nuno Melo Sousa image 43" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d2c2f82e-cbd0-049f-4fc6-295c3b491a2c.jpeg" alt="Nuno Melo Sousa image 44" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ae686f42-7487-9098-4463-7d3c99ea7c15.jpeg" alt="Nuno Melo Sousa image 45" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/564d16a4-cc7d-4158-60de-b2e79602bb3d.jpeg" alt="Nuno Melo Sousa image 46" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/53c62437-7f80-8d1f-bb66-4b418ca6af2f.png" alt="Nuno Melo Sousa image 47" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0be19d53-8c05-a8f2-3615-2b3bf7a57d2c.jpg" alt="Nuno Melo Sousa image 48" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>48 images</span>
+    </footer>
+</body>
+</html>

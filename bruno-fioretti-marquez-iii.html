@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bruno Fioretti Marquez - III - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1827</p>
+        <h1>Bruno Fioretti Marquez - III</h1>
+        <p class='description'>From the Daily Dose architecture newsletter by Raphael Kadid. Daily Dose 1827</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/44cc9ba9-64ea-9b19-e3a2-e8256e82087a.jpeg" alt="Bruno Fioretti Marquez - III image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/40500b37-c70e-2d94-b361-3ed26d17321b.jpeg" alt="Bruno Fioretti Marquez - III image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/89188c48-0f8a-9e0b-529d-1b66318bd703.jpeg" alt="Bruno Fioretti Marquez - III image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0b856f9b-140a-9d74-7134-56a010410518.jpeg" alt="Bruno Fioretti Marquez - III image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d6f80795-66c2-eaaa-eb65-47fc7766d056.jpeg" alt="Bruno Fioretti Marquez - III image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/755a72c4-b817-eef7-6d5c-d10289f42632.jpeg" alt="Bruno Fioretti Marquez - III image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e34efff9-c8de-8329-70f4-aaa8653bad25.jpeg" alt="Bruno Fioretti Marquez - III image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4beaca8a-4ce5-18b1-d61d-375008c61029.jpeg" alt="Bruno Fioretti Marquez - III image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/878d5991-7476-dfa5-f86f-b3fb6b883335.jpeg" alt="Bruno Fioretti Marquez - III image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6ba7fc45-6943-119d-3598-d540f44c757d.jpeg" alt="Bruno Fioretti Marquez - III image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/91ca3254-ca3e-f8fb-28f3-fd3956e426f3.png" alt="Bruno Fioretti Marquez - III image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/80580654-0e0a-2142-d1a8-edbe1169e20e.jpeg" alt="Bruno Fioretti Marquez - III image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d62e72ee-ad2c-8d39-104f-1ea17b9c6889.jpeg" alt="Bruno Fioretti Marquez - III image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/df97b023-9394-0be9-06f8-78859ae02baa.jpeg" alt="Bruno Fioretti Marquez - III image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/095492c9-cc0c-a1cd-28c8-ede4ea8ebc72.jpeg" alt="Bruno Fioretti Marquez - III image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/84997cc8-4dea-985b-f0ae-3d9648752d58.jpeg" alt="Bruno Fioretti Marquez - III image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7cd24741-a9e0-4792-f544-36d84d6fe43e.jpeg" alt="Bruno Fioretti Marquez - III image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/57bbf548-260e-cb7b-c734-7b5185173db0.jpeg" alt="Bruno Fioretti Marquez - III image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a90b1cfc-5002-6528-9203-bba3a23d106d.jpeg" alt="Bruno Fioretti Marquez - III image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3b9093c0-94bc-537e-8d19-36a702081fc1.jpeg" alt="Bruno Fioretti Marquez - III image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6430a01a-6145-4a8d-2c58-363bf555161e.jpeg" alt="Bruno Fioretti Marquez - III image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ed32690f-5ec1-5371-b117-957310877e6e.jpeg" alt="Bruno Fioretti Marquez - III image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5ce83d0a-61ae-2d9d-584a-8b6b456a2c8e.jpeg" alt="Bruno Fioretti Marquez - III image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/10cf1b6a-e94d-8c79-5018-f1e4b37c08d7.jpeg" alt="Bruno Fioretti Marquez - III image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6c5ac609-6826-ad21-b455-82172c06c0cc.jpeg" alt="Bruno Fioretti Marquez - III image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/48e0d6b5-2194-b712-a543-c92d6950d7b7.jpeg" alt="Bruno Fioretti Marquez - III image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/461cd8da-6018-6804-f7f5-23150a975cce.jpeg" alt="Bruno Fioretti Marquez - III image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a57e6491-27d7-15b4-0113-44c5a6e2c65f.jpeg" alt="Bruno Fioretti Marquez - III image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9e9f17db-ce2b-9794-eee8-bb9cc56f07af.jpeg" alt="Bruno Fioretti Marquez - III image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a5ee178e-b8c2-0684-3b6f-22251657bcb1.jpeg" alt="Bruno Fioretti Marquez - III image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/33bfcb05-d31b-6468-0e1c-78a79f399199.jpeg" alt="Bruno Fioretti Marquez - III image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/402443d5-57e8-30f7-0c3c-131377de59e0.jpeg" alt="Bruno Fioretti Marquez - III image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f4aae0dc-8d49-4040-55c6-02eee17cb197.jpeg" alt="Bruno Fioretti Marquez - III image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a855a7a7-4cda-d4f6-593f-7ab2f0e60edf.jpeg" alt="Bruno Fioretti Marquez - III image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/53fde29a-5d4d-d0d8-6e75-e5b5f27e0683.jpeg" alt="Bruno Fioretti Marquez - III image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1a0a6e8b-b91a-871c-c161-d2b491ac4882.jpeg" alt="Bruno Fioretti Marquez - III image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a4215657-68ec-fb6e-8f86-d1dd11d73cc0.jpeg" alt="Bruno Fioretti Marquez - III image 37" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c21ed164-5c4e-1c28-91b2-2b978a99f5ac.jpeg" alt="Bruno Fioretti Marquez - III image 38" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e77e7a16-505c-87c1-5df5-45d5e91faa19.jpeg" alt="Bruno Fioretti Marquez - III image 39" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e111c0ef-cbce-7052-c27b-4925ec82d5af.jpeg" alt="Bruno Fioretti Marquez - III image 40" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/814436f1-7a81-aa42-ea7f-c99c1e12b9e8.jpeg" alt="Bruno Fioretti Marquez - III image 41" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b03e8dca-3e75-730c-8c43-891f9c1ea566.jpeg" alt="Bruno Fioretti Marquez - III image 42" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a467d3f5-d2d8-b622-d8af-109d43152c95.jpeg" alt="Bruno Fioretti Marquez - III image 43" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/977a4004-8fdb-2118-8766-1d316914db14.jpeg" alt="Bruno Fioretti Marquez - III image 44" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6c967d7d-c12e-a2cd-f5b3-069c3570455f.jpeg" alt="Bruno Fioretti Marquez - III image 45" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/69bca56f-0437-82e2-e036-0edf9bc97893.jpeg" alt="Bruno Fioretti Marquez - III image 46" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/423144ff-5dbd-917c-0161-02055f6cafd6.jpeg" alt="Bruno Fioretti Marquez - III image 47" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f5dc52fe-d1a3-e0ac-25f9-b2b41276996e.jpeg" alt="Bruno Fioretti Marquez - III image 48" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0e8c3d9d-9468-eb16-1480-6e2b5afb90fc.jpeg" alt="Bruno Fioretti Marquez - III image 49" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/cc561f5e-80dc-2130-da96-effca981d22e.png" alt="Bruno Fioretti Marquez - III image 50" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/11215ce4-a39d-53c6-b475-9be2a49eb58a.png" alt="Bruno Fioretti Marquez - III image 51" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>51 images</span>
+    </footer>
+</body>
+</html>

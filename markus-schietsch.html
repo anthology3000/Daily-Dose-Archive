@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Markus Schietsch - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1895</p>
+        <h1>Markus Schietsch</h1>
+        <p class='description'>Daily Dose Monographic Images 1895 | Markus Schietsch Photography by Dominique Marc Wehrli, Andreas Buschmann, Federico Farinatti, Roland Tännler, Seraina Wirz, Hendrik Roos.</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/28f4a8e9-8955-08b9-f878-5b24b1efb4ee.jpeg" alt="Markus Schietsch image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1ba1811a-7637-9266-9542-b5cce8ef34d9.jpeg" alt="Markus Schietsch image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/49a2d840-66d7-da1b-4da8-9e8831351557.jpeg" alt="Markus Schietsch image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a084e6f2-28fc-4bcd-bdec-d6282fda67c4.jpeg" alt="Markus Schietsch image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e4f1ae53-c9fc-593e-c092-9b1fbf8e1913.jpeg" alt="Markus Schietsch image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/fb92e4fb-5a57-88b7-d1bc-50d3e32b72ff.jpeg" alt="Markus Schietsch image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d347dfa4-b05f-c532-fab2-c7a5595bab96.jpeg" alt="Markus Schietsch image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/dc38555a-adc2-9f81-f312-ef90ce2cf682.jpeg" alt="Markus Schietsch image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/945dba70-de9f-56f4-3503-ea56f520c70e.jpeg" alt="Markus Schietsch image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ed491029-372e-8932-6568-b3e852681b97.jpeg" alt="Markus Schietsch image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c28e50ca-418c-8191-0a5e-93a497c339e3.jpeg" alt="Markus Schietsch image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/47e6b59e-ad90-f3e7-4586-06707c51f6e7.jpeg" alt="Markus Schietsch image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3e7a5fb4-c04e-92d0-673b-70aac133899e.jpeg" alt="Markus Schietsch image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/14213af0-589f-042f-b16d-7e8c6b0c0e4d.jpeg" alt="Markus Schietsch image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9d30bd81-dee7-6880-0a34-afe99f2890a8.jpeg" alt="Markus Schietsch image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c0e4d16e-b73d-4381-fdd7-e5e05453903a.jpg" alt="Markus Schietsch image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c05c854d-a178-0853-7b12-d1c90d0f482c.gif" alt="Markus Schietsch image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f6295efe-8462-c2f8-ad07-2cef09b0cdf9.gif" alt="Markus Schietsch image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/fa9eba15-7c20-b4fd-53d4-38b9a6d6763b.gif" alt="Markus Schietsch image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3d3f8493-d341-e9d6-45c6-23178c748497.jpeg" alt="Markus Schietsch image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/505bbfe9-f27c-ea27-0032-b65a739b3a76.gif" alt="Markus Schietsch image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ac9845c0-8caf-fe8c-3fd4-5c30600ba106.jpeg" alt="Markus Schietsch image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/526de02f-3751-73e5-7aea-109ee57fd280.jpeg" alt="Markus Schietsch image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4b1f144a-66e3-ba43-909b-8f28dc4165c0.jpeg" alt="Markus Schietsch image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/80b2b4a4-22ac-a8d7-e40e-4fd0782a6de2.jpeg" alt="Markus Schietsch image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/68e61ea9-3113-ab79-79cb-36861a4b5c5e.jpeg" alt="Markus Schietsch image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/84eda7ae-2374-771d-10ce-d11a4515ed6d.jpeg" alt="Markus Schietsch image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/71f8eae3-c249-f2bd-35eb-4202423011ff.jpeg" alt="Markus Schietsch image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4c299110-eb6e-d51f-4615-2a89d8943615.jpeg" alt="Markus Schietsch image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9f4ef13c-3a08-fdbf-af38-d94c76b61d5d.jpeg" alt="Markus Schietsch image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b1e0b66b-2aec-72c4-e5e2-2bd0b9152c99.jpeg" alt="Markus Schietsch image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/646a16f6-340a-97bb-fda1-b69de3a7403a.jpeg" alt="Markus Schietsch image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/6c729c7a-6d07-c4df-32cf-5b71da21770c.jpeg" alt="Markus Schietsch image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e684e037-26b5-6509-b268-11282b861c85.jpeg" alt="Markus Schietsch image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/210f1d6b-f2d9-50dd-dad8-cb86f76e0fb6.jpeg" alt="Markus Schietsch image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/c67134d7-8f62-2f03-6abb-9cfdc78136b5.jpeg" alt="Markus Schietsch image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a69bd78f-ae90-10ac-2ea4-cb40b63e86e1.jpeg" alt="Markus Schietsch image 37" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/06141399-bfcc-9542-190e-a19d1d4ae155.jpeg" alt="Markus Schietsch image 38" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/6248e7eb-7376-d82f-6b72-5abdcb07ad81.jpeg" alt="Markus Schietsch image 39" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b05d108f-4500-71e5-4cc7-05dfca394d08.jpeg" alt="Markus Schietsch image 40" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/15f9d0fe-25c8-685d-b912-15d328b1861e.jpeg" alt="Markus Schietsch image 41" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7c140d11-e699-53c8-a574-c099943a5a12.jpeg" alt="Markus Schietsch image 42" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a94c87ac-5568-e31f-9fb2-b32fb3dc1fc8.jpeg" alt="Markus Schietsch image 43" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/35754626-cb0e-6a89-f34d-9e5d4cdf7550.jpeg" alt="Markus Schietsch image 44" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e1ff847e-b62b-4782-23ba-f9fe112add3c.jpeg" alt="Markus Schietsch image 45" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2e67246b-8f99-d1a4-63f0-8f919b8cbc52.jpeg" alt="Markus Schietsch image 46" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>46 images</span>
+    </footer>
+</body>
+</html>

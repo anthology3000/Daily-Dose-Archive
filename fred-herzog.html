@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fred Herzog - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1255</p>
+        <h1>Fred Herzog</h1>
+        <p class='description'>Daily Dose From now to your death 1255 | Fred Herzog “I take pride in saying these are all how we looked, not how we wanted to look, or staged. You cannot stage pictures. That is something I have many many times defended. People say ‘Well you can stage that.’ I say ‘No you cannot, and I can prove it to you.’ Many times over I’ve taken a second shot after [some] kids have seen me, and nothing. It’s a different picture.”</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/28ce3866-cc71-4c5b-9bf7-bbb4c98e9dfd.jpg" alt="Fred Herzog image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/30735d36-6cd3-4ebe-82ac-738e37772c47.jpg" alt="Fred Herzog image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/799f4273-7dc8-499c-8c5d-d6be3f9fcab5.jpg" alt="Fred Herzog image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/2aca5415-b1da-48c6-ac87-bc01bc6559c6.jpg" alt="Fred Herzog image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/48f4907b-06fd-4db1-97bb-70ac6c6dc350.jpg" alt="Fred Herzog image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/7245b12d-fb79-4751-9a63-1ff07d640181.jpg" alt="Fred Herzog image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/0e2a74d5-7be9-4f72-9fc7-aec825ab6012.jpg" alt="Fred Herzog image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/30000984-86d6-4964-b19d-f4192bb00e18.jpg" alt="Fred Herzog image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/7381fd52-c1fa-4aac-aa80-10d57a704d23.jpg" alt="Fred Herzog image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/6cf46dd3-c263-43d4-af17-5211a02fd0b2.jpg" alt="Fred Herzog image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/0ec7c821-afb9-4467-953c-a48ecd596fa8.jpg" alt="Fred Herzog image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/12a8d8f2-750c-49a8-8842-aa31bfe76ede.jpg" alt="Fred Herzog image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/a3b20f1f-013c-4f84-9e7e-9e3ecb6ec642.jpg" alt="Fred Herzog image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/977d9b27-ca27-4450-bafe-be81ae995c1f.jpg" alt="Fred Herzog image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/ad4f47f7-c242-45cf-9de2-30849a7a5466.jpg" alt="Fred Herzog image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/663f8625-563c-4a13-91e6-9d801b52c0e8.jpg" alt="Fred Herzog image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/f0b70789-d351-4768-aa47-21b5c4e417c2.jpg" alt="Fred Herzog image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/66c13198-74c2-48a4-b76e-41286fc67d1d.jpg" alt="Fred Herzog image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/519cf369-570e-4227-9b43-05086919dcc0.jpg" alt="Fred Herzog image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/4d2b118f-790a-476f-82c9-57436a9616dc.jpg" alt="Fred Herzog image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/3a427ee7-cc6f-481b-aa54-84992cf6ef7e.jpg" alt="Fred Herzog image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/9fbea283-fdec-4f40-a260-6a245be694d1.jpg" alt="Fred Herzog image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/d802ac38-9963-4677-860e-ea8ea9b6ff25.jpg" alt="Fred Herzog image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/e2efb2c9-a21d-467d-bdd2-8af0752d73d0.jpg" alt="Fred Herzog image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/17f8c7ea-89a8-4691-b65f-b8c00dfa1efe.jpg" alt="Fred Herzog image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/_compresseds/567cb526-8187-44fa-ad60-e91257fa9891.jpg" alt="Fred Herzog image 26" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>26 images</span>
+    </footer>
+</body>
+</html>

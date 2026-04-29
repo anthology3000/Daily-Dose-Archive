@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feilden Fowles - III - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1877</p>
+        <h1>Feilden Fowles - III</h1>
+        <p class='description'>Daily Dose Monographic Images 1877 | Feilden Fowles - III Photography by David Grandorge, Jim Stephenson, Kendal Noctor, Peter Cook. Thanks to Claire Curtice.</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/56d58103-f2f6-3d7d-011e-4d753b5218da.jpg" alt="Feilden Fowles - III image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/ac83f20e-5f6d-45c9-046b-57ed9e08aa92.jpg" alt="Feilden Fowles - III image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/80668874-5efc-6b69-71ac-0e84c9b8be4b.jpg" alt="Feilden Fowles - III image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/21c05845-50e3-15d7-015e-07a941385e4d.jpg" alt="Feilden Fowles - III image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/345dd6c3-d485-12b9-a355-4369bbef8395.jpeg" alt="Feilden Fowles - III image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b7b68752-69aa-7c39-5791-3eb46a2f574d.jpeg" alt="Feilden Fowles - III image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9a225b01-4e93-5a8d-be41-da4a8420cb1e.jpeg" alt="Feilden Fowles - III image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d54e0adf-50a5-511a-ebf3-42ddc298300c.jpg" alt="Feilden Fowles - III image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/be4f0f0b-ec81-852e-db00-18dfa920d3e8.jpeg" alt="Feilden Fowles - III image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/76e90cb0-fc25-3960-cf33-57c58b7375ee.jpeg" alt="Feilden Fowles - III image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f6f0d161-25ce-0cc2-2919-4e33e57de78c.jpeg" alt="Feilden Fowles - III image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/41088e5f-9c1d-3e44-cdc1-0daa0d1086b6.jpeg" alt="Feilden Fowles - III image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8e248904-7284-e503-d8f4-2f12154eee0c.jpeg" alt="Feilden Fowles - III image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/25313a8c-b60b-5d8e-961f-9fa6556eb672.jpeg" alt="Feilden Fowles - III image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2b50f3cc-7e5d-92a2-1459-64889138b185.jpeg" alt="Feilden Fowles - III image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b90b41a7-0ce8-aa2d-40ac-3a17c1575e90.jpeg" alt="Feilden Fowles - III image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b0cd72bc-0a90-7d1b-a084-a4ac42e31732.jpeg" alt="Feilden Fowles - III image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ed902e72-c7ea-eb73-ab90-c121bb92dd40.jpeg" alt="Feilden Fowles - III image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/54dfd916-1c0a-4ed3-e93d-f27c6ffae170.jpeg" alt="Feilden Fowles - III image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/69515584-ea99-a699-a914-ca3577758051.jpeg" alt="Feilden Fowles - III image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0e95c8fc-477f-3f3c-6306-cea1be55d78a.jpeg" alt="Feilden Fowles - III image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/bf26b573-ac95-0976-6063-60a53b91d51d.jpeg" alt="Feilden Fowles - III image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/732a5db0-205f-6ea9-b78e-6ea879051a71.jpeg" alt="Feilden Fowles - III image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/97ed797c-7ab2-60de-b23e-9f8413f1bdba.jpg" alt="Feilden Fowles - III image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/11a51809-4ee8-ad3b-22f5-2cec8052f8d3.jpg" alt="Feilden Fowles - III image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1e0c2fc8-32c9-ffe3-ed79-cf9d9487735b.jpg" alt="Feilden Fowles - III image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/575a91a5-9f84-7bf2-f37a-d575c32df851.jpeg" alt="Feilden Fowles - III image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/06ee4351-3624-1f22-2412-610e073f87d5.jpeg" alt="Feilden Fowles - III image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/cc7f9452-2acb-fbf0-bcef-32e0260654c4.jpg" alt="Feilden Fowles - III image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/bec429a6-35a7-03cf-cf11-eb811bf6511d.jpg" alt="Feilden Fowles - III image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/32c0bf7e-4b28-ba47-8c4e-117fdf452d3d.jpg" alt="Feilden Fowles - III image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4b324d3b-2005-d29b-035b-fbc2f4649db0.jpg" alt="Feilden Fowles - III image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7c2a0788-cbb2-399a-7de9-446755545117.jpeg" alt="Feilden Fowles - III image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d010911c-1863-1e62-3f12-4c659adc7961.jpg" alt="Feilden Fowles - III image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a3975c69-97f2-bf00-9eca-07e4ba4990c9.jpg" alt="Feilden Fowles - III image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/4d184fa5-1249-eced-6c4b-9b8ead4d5ee6.jpg" alt="Feilden Fowles - III image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8f97bc1f-65ea-3d70-8269-3f6437cfa91c.jpeg" alt="Feilden Fowles - III image 37" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/fd750e1d-1824-56be-bd2b-b0812dde647b.jpeg" alt="Feilden Fowles - III image 38" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/bd534c0c-c4a7-0e91-4804-8474df6c0ee7.jpeg" alt="Feilden Fowles - III image 39" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>39 images</span>
+    </footer>
+</body>
+</html>

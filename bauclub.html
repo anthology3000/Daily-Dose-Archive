@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bauclub - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1783</p>
+        <h1>Bauclub</h1>
+        <p class='description'>Daily Dose Monographic Images 1783 | Bauclub Photography by Severin Malaud, Brice Thieffry, Nicolas da Silva Lucas, Bauclub. Thanks to Andrea Caldas León.</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6fb69399-8a4f-0a7d-691a-961449cfe723.jpeg" alt="Bauclub image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b5813963-452d-ef2b-54db-db8e707fb928.jpeg" alt="Bauclub image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/170e7e97-b87e-140c-a2b7-d54f53324bc5.jpeg" alt="Bauclub image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c03c3852-484e-6b17-a0f8-8c23ddd71a75.jpeg" alt="Bauclub image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/345db9b4-8064-8816-7ce9-772af0e7e07a.jpeg" alt="Bauclub image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/37569385-5c3c-6018-1553-2d65c4a4ff98.jpeg" alt="Bauclub image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/649ba41a-34c0-b247-fb7f-79378f7ab5b7.jpeg" alt="Bauclub image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b051a95a-f5c4-135e-76bf-d2e4d9984b32.jpeg" alt="Bauclub image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3f59323a-fefe-68fe-54fe-dd1f8b90cb46.jpeg" alt="Bauclub image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/99dab521-7683-0039-f224-8ef66356a2e2.jpeg" alt="Bauclub image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e000455e-0826-b2d3-c050-696983394872.jpeg" alt="Bauclub image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3e99af33-0808-38d0-bc86-b071f149a356.jpeg" alt="Bauclub image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/673132db-0352-61fa-9e00-a7f67d00835a.jpeg" alt="Bauclub image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/bf62b5c3-4317-cca4-5e98-9cdb85f9ac99.jpeg" alt="Bauclub image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1b7816a1-3557-e0f1-9c0d-1161556d676d.jpeg" alt="Bauclub image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e36f81c2-4eb6-2643-7eb1-91114aaf7754.jpeg" alt="Bauclub image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/eedd0ced-5b20-9270-1488-eca210e7e96e.jpeg" alt="Bauclub image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e2323ab6-5c15-6088-74b4-1b75bcd34e11.jpeg" alt="Bauclub image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3a663c0f-a993-51f4-5ba4-b645e5c98c4c.jpeg" alt="Bauclub image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3a04eb6f-6f7f-44a0-53b9-ab42ba77940b.jpeg" alt="Bauclub image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/151a1a4a-8066-356f-15bb-2f5bef78e291.jpeg" alt="Bauclub image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/09d52004-c334-d1d4-7702-fb925090cb24.jpeg" alt="Bauclub image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d39ac8ca-ff5f-1f97-2020-154903b4f81b.jpeg" alt="Bauclub image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/40dbe373-8154-5ae3-3a81-c6f6fdb9c4f3.jpeg" alt="Bauclub image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a8a732d4-449e-0d9a-f606-5cf5c26bd82f.jpeg" alt="Bauclub image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8f7d00d9-414d-c6a1-3429-f337ae9019da.jpeg" alt="Bauclub image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c8dc33fe-0477-f669-28e0-cd14922a3f7c.jpeg" alt="Bauclub image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/79409261-7cb3-767f-1d61-46c3949ecf63.jpeg" alt="Bauclub image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e70de26c-2f73-e584-67a3-32ccb94955f4.jpeg" alt="Bauclub image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/cf2ff6ff-eb3d-a203-8f48-f08099ff98d4.jpeg" alt="Bauclub image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/81648753-7d5d-25eb-9df3-c470accdf598.jpeg" alt="Bauclub image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1492298e-a7d2-0682-952a-95b8de29f592.jpeg" alt="Bauclub image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/208467e3-f689-fa26-54cb-b030d7ad03d5.jpeg" alt="Bauclub image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b652ac8b-ccbc-b638-0389-56858290b19a.jpeg" alt="Bauclub image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/73ae2efe-5778-cfd0-21ca-eb0f0104d1be.jpeg" alt="Bauclub image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/08b0fd30-2798-8385-c450-654a8060258c.jpeg" alt="Bauclub image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8b8f32a2-d4c7-b9a5-7736-f053e5b4432b.jpeg" alt="Bauclub image 37" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a3e00a74-1b2c-5377-d487-2a96ec14b2e9.jpeg" alt="Bauclub image 38" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7d18d8ef-74ec-2f22-a3dc-2f88a3851e93.jpeg" alt="Bauclub image 39" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/28e68e58-7831-f744-b335-8774d486f41c.jpeg" alt="Bauclub image 40" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/57f16ffb-f64f-0d2f-0102-0ef5c40aeda0.jpeg" alt="Bauclub image 41" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/42bfec34-74bf-8ba8-a096-023f0aa5a076.jpeg" alt="Bauclub image 42" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/926ff503-19b9-dc22-e5d6-cef7ef193710.jpeg" alt="Bauclub image 43" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f3a8c851-fd90-6c34-352b-9b37010fa36d.jpeg" alt="Bauclub image 44" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5c9f452f-c2c1-caab-3513-e5604c0611da.jpeg" alt="Bauclub image 45" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/112edc3d-b8c8-cb29-709a-ac5869f66284.jpeg" alt="Bauclub image 46" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6ca32464-db77-0f14-899e-860fb5c8b690.jpeg" alt="Bauclub image 47" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/20dde790-618f-ecf4-858a-c26683af8a12.jpeg" alt="Bauclub image 48" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/16969097-c2bb-7b72-9a6c-d725359b7d49.jpeg" alt="Bauclub image 49" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e13ac013-ed64-6798-872f-a492a4bbb217.jpeg" alt="Bauclub image 50" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/55164c57-360a-91b0-c182-88f18688e1ba.jpeg" alt="Bauclub image 51" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/bca08b86-b86e-8ebb-c347-d1ebe5f5f185.jpeg" alt="Bauclub image 52" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3e910031-d873-a972-a9d5-98df32a87553.jpeg" alt="Bauclub image 53" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>53 images</span>
+    </footer>
+</body>
+</html>

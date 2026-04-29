@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Barão-Hutter - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1881</p>
+        <h1>Barão-Hutter</h1>
+        <p class='description'>Daily Dose Monographic Images 1881 | Barão-Hutter - Alte Reithalle Alte Reithalle is a beautiful film by by Sebastian Vargas, presenting the transformation of the Alte Reithalle in Aarau, Switzerland, into a multifunctional concert, dance, and theater venue. The project, which won first prize in an open competition, represents over a decade of work (2012–2024). While the original spatial program called for two separate halls, Barão-Hutter proposed a design featuring a single, open hall, divided only by long curtains. Upon entering, the fabrics, which also double as an extension of the roof structure, dramatically hang over the foyer. These curtains act as acoustic barriers between the spaces. To watch the movie: https://profiler.world/watch/barao-hutter Architecture by Barão Hutter, A f...</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5b53c320-c6d2-22b8-5b99-7b8f90fd8469.jpg" alt="Barão-Hutter image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f44b5374-5a82-20ad-ceb1-1812752214ec.jpg" alt="Barão-Hutter image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/fc22be2d-6ae3-b008-bc96-8cdcce28df86.jpg" alt="Barão-Hutter image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/37d228ed-61c6-0cc2-a64e-0242da474d9f.jpg" alt="Barão-Hutter image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/90eb716c-b3ba-6419-c4b2-41bc51a624ab.jpg" alt="Barão-Hutter image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/bbc21d37-d9fc-beb4-aa1b-1e7375fc650e.jpg" alt="Barão-Hutter image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/c77272a7-d909-d041-7454-86bfc886bb6d.jpg" alt="Barão-Hutter image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/a1fcdb93-74c5-8ba7-8501-f93fd2d29b11.jpg" alt="Barão-Hutter image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/c3d0b4c5-7607-7dde-b72b-359fc7445d55.jpg" alt="Barão-Hutter image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d097ce8a-e035-6e27-f4b5-2d2ff02059f1.jpg" alt="Barão-Hutter image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/74518766-5380-609f-0fae-e164c36dc761.jpg" alt="Barão-Hutter image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c3a79356-ed62-9df2-b6bd-444ffcf104b7.jpg" alt="Barão-Hutter image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/934759a2-4d5a-d241-b5da-3e901d22cc18.jpg" alt="Barão-Hutter image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/5c3d24bf-c268-4146-6c74-f6766408f0e9.jpg" alt="Barão-Hutter image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/8040fded-3382-a79f-3137-4717a2b8750f.jpg" alt="Barão-Hutter image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/5760f98c-4cc3-f1b8-4b30-6a3fc4b46897.jpg" alt="Barão-Hutter image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/b3756cb8-e754-0cba-3a88-5e3834da9e71.jpg" alt="Barão-Hutter image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/12501296-c6e2-4e29-cf15-95d3f913f724.jpg" alt="Barão-Hutter image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/00d44945-a8d8-7a0c-4f11-69868b9596d0.jpg" alt="Barão-Hutter image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c168a02d-a2b0-c623-1a66-019738193a10.jpg" alt="Barão-Hutter image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7db45722-982e-fc78-e382-e49068fd34d1.jpg" alt="Barão-Hutter image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/79ec804f-3002-468f-7602-77181ca9d591.jpg" alt="Barão-Hutter image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2126a47b-a539-fbda-579b-d44535fdd652.jpg" alt="Barão-Hutter image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6eb29ae5-0f07-820a-dc46-0fad7c878762.jpg" alt="Barão-Hutter image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a2804af7-892c-ad91-dcc1-32fa0689c4cb.jpg" alt="Barão-Hutter image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5000d5a7-72f1-0710-2fde-21023cbc6661.jpg" alt="Barão-Hutter image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9d627ab4-a5e7-1d01-7ef7-0df547d8246e.jpg" alt="Barão-Hutter image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/55778145-c4ae-b100-72dd-ff2422728260.jpg" alt="Barão-Hutter image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/671b02e8-645b-abfd-564c-ee15886abb31.jpg" alt="Barão-Hutter image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/fc53d052-5206-972b-3568-e2ddf0043e4c.jpg" alt="Barão-Hutter image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ad1a064a-bf73-fb47-45f1-38c4df2c3265.jpg" alt="Barão-Hutter image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e63c3851-8b23-6d2a-4766-05e06012ea04.jpg" alt="Barão-Hutter image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/03621bfb-3077-6120-e89c-4146ed086aed.jpg" alt="Barão-Hutter image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/882d9ca3-9655-85e2-a460-678295696a07.jpg" alt="Barão-Hutter image 34" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>34 images</span>
+    </footer>
+</body>
+</html>

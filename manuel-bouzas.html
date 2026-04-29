@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manuel Bouzas - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1853</p>
+        <h1>Manuel Bouzas</h1>
+        <p class='description'>Daily Dose Monographic Images 1853 | Manuel Bouzas Very poetic and beautifully detailed works by Manuel Bouzas, photographed by Luis Diaz Diaz &amp; Antonio Bouzas.</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2e0a7ec0-e6f9-fb3d-a417-a7b6da5d8b63.jpeg" alt="Manuel Bouzas image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b14619b6-340f-62b6-8f82-b37f081d8a3b.jpeg" alt="Manuel Bouzas image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/87fc4096-0372-9463-5d3b-97ca2ee36a2b.jpeg" alt="Manuel Bouzas image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b535d59e-fe92-6c3d-d737-296e60bc4b14.jpeg" alt="Manuel Bouzas image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7fc0fd75-aa10-f5d3-0d36-9373bacc004a.jpeg" alt="Manuel Bouzas image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/70b33f4f-35d5-f6bd-d271-f786153ac74d.jpeg" alt="Manuel Bouzas image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0784b37e-00fa-a3af-d70b-991074b16a6e.jpeg" alt="Manuel Bouzas image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5dc94708-a88f-64e8-139c-41d4d355ff2c.jpeg" alt="Manuel Bouzas image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2ca6747f-38ee-a033-45f6-517f52ecfcbb.jpeg" alt="Manuel Bouzas image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9cb8b4b3-4518-dd7e-28fb-1217f9d61d91.jpeg" alt="Manuel Bouzas image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c115b94b-5ce1-1702-bb00-4da9baf03e50.jpeg" alt="Manuel Bouzas image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4756ffd0-80b1-c396-85b8-630ca66b8d1e.jpeg" alt="Manuel Bouzas image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4886649c-1554-d868-95d3-cf5dd8b421b6.jpeg" alt="Manuel Bouzas image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a0c9f123-c71c-693a-d7d0-859f1753dbb7.jpeg" alt="Manuel Bouzas image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d7c7dbcd-47aa-bd27-2075-258c27d385f1.jpeg" alt="Manuel Bouzas image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/26a64dbb-732d-b77b-7c63-5cd96eba0e10.jpeg" alt="Manuel Bouzas image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/89f581b4-cce7-a889-24d4-ef39b048ca50.jpeg" alt="Manuel Bouzas image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b82beeda-9124-f3b9-e40b-acec545332f9.jpeg" alt="Manuel Bouzas image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a8e940ec-4ac5-6f09-3695-59ca7595b372.jpeg" alt="Manuel Bouzas image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b1592620-1a06-308b-38dd-b26bad60cc98.jpeg" alt="Manuel Bouzas image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/cfb40743-ee7e-74f0-c09b-b71d70c5945e.jpeg" alt="Manuel Bouzas image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3e7a45f1-d12a-bcf2-815c-35bffc164d21.jpeg" alt="Manuel Bouzas image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5a644825-d1b2-663a-c143-5d79998d5a8a.jpeg" alt="Manuel Bouzas image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/364365ab-0c9a-b8f1-a65c-87b6478dbeac.jpeg" alt="Manuel Bouzas image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/dff4b2fc-118a-5213-2075-592c7a06609e.jpeg" alt="Manuel Bouzas image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/919bf26d-cd37-c742-0e0e-cb16e1fff202.jpeg" alt="Manuel Bouzas image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/536f56f1-26e0-af89-d268-66a89842e8c4.jpeg" alt="Manuel Bouzas image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/76f90337-5c38-bc3f-dd85-51bf6d91bc5c.jpeg" alt="Manuel Bouzas image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c2bebef0-4133-9c86-0c44-8da658e4d54c.jpeg" alt="Manuel Bouzas image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/572295a0-7af9-19f5-7975-a4388b2a03ac.jpeg" alt="Manuel Bouzas image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8a710583-815f-4d0a-3300-da001831253c.jpeg" alt="Manuel Bouzas image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/395f260f-0c02-fd5f-b361-9d97ba13d785.jpeg" alt="Manuel Bouzas image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6d130ca8-86f5-95c9-a985-42455ac8cb12.jpeg" alt="Manuel Bouzas image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/90927e4d-94a1-0f61-a6f0-fbb65e3f4ca7.jpeg" alt="Manuel Bouzas image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2d76533e-b0f7-441d-c0e1-a953fcc2f759.jpeg" alt="Manuel Bouzas image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/525e2113-f3c3-bdb8-cee5-a0234959160a.jpeg" alt="Manuel Bouzas image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2b60ef16-a41e-83a5-a320-5eb430cccbad.jpeg" alt="Manuel Bouzas image 37" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/688e1cb2-798a-5a51-1c29-64f59489d7c0.jpeg" alt="Manuel Bouzas image 38" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9a4bc4ae-26cc-abdf-ae43-dfa0c68acdd7.jpeg" alt="Manuel Bouzas image 39" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/87c23c5c-f6ec-c05d-82fa-606ba7a08fc1.jpeg" alt="Manuel Bouzas image 40" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/72bbfdca-0421-8431-38b6-755b99e35bee.jpeg" alt="Manuel Bouzas image 41" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3a74b085-fd30-731e-597b-86369c04bd00.jpeg" alt="Manuel Bouzas image 42" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/eb179227-09e4-3038-919d-9226c69aeaa8.jpeg" alt="Manuel Bouzas image 43" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/58dad9af-5567-1763-a49f-aad060800ca1.jpeg" alt="Manuel Bouzas image 44" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8e898394-8851-05e4-833a-9f69745f403e.jpeg" alt="Manuel Bouzas image 45" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d04acff6-115e-3f36-5b37-b8d24eaf5425.jpeg" alt="Manuel Bouzas image 46" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7863f67b-9bae-c32f-c249-5522691cc226.jpeg" alt="Manuel Bouzas image 47" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7237a664-0f29-b6bf-92d3-03c6b9acecbc.jpeg" alt="Manuel Bouzas image 48" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/c8695687-c5f0-2c68-9862-d3ca2c2a77cd.jpeg" alt="Manuel Bouzas image 49" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/795a1d80-46f0-ab0c-60fe-98e7245dd5bf.jpeg" alt="Manuel Bouzas image 50" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/99d86c70-dac0-34e8-826a-768b885992df.jpeg" alt="Manuel Bouzas image 51" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b76e5bf5-3b17-8635-c1fb-695d4f771bd9.jpeg" alt="Manuel Bouzas image 52" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a97e56f8-fd49-8549-434e-a4ac2872eec8.jpeg" alt="Manuel Bouzas image 53" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/452c0585-f5df-8b57-7fc4-47978c6fedb6.jpeg" alt="Manuel Bouzas image 54" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/57c72d7d-1b1b-982e-7f3a-01789aa3f893.jpeg" alt="Manuel Bouzas image 55" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4118a86b-ee13-fb02-0866-af0a07700e4d.jpeg" alt="Manuel Bouzas image 56" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e70aafb7-65de-a023-332e-418ea49f2d0a.jpeg" alt="Manuel Bouzas image 57" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>57 images</span>
+    </footer>
+</body>
+</html>

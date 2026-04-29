@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guy Rottier - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1924</p>
+        <h1>Guy Rottier</h1>
+        <p class='description'>Daily Dose Monographic Images 1924 | Guy Rottier &quot;Trained in the wake of the modernists and the avant‑garde, after Le Corbusier (1887–1965) who elected him as foreman of the construction site of the Unité d’habitation de Marseille [Housing Unit of Marseille], he later joined the Atelier des bâtisseurs [Builders’ Studio] under the direction of Vladimir Bodiansky (1894–1966). An architect-advisor to the Cher department, France, during the post-war reconstruction, a member of the Groupe international d’architecture prospective (GIAP) with his friend, the art historian Michel Ragon (1924‑2020), his heterodox creative fervour led him to become the only architect member of the École de Nice, which included artists Ben (1935), Yves Klein (1928–1962), and Arman (1928–2005). Guy Rottier transcen...</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0c8f7162-4dc4-5815-d84f-2e2f70b3dd53.jpeg" alt="Guy Rottier image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/af2403e4-1601-effb-bfb0-fcfe259c54f1.jpg" alt="Guy Rottier image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b43c7313-c829-933a-71e6-80252bbdb77b.jpg" alt="Guy Rottier image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7d70f197-81c4-c7b8-3b43-76932d1dbb7a.jpg" alt="Guy Rottier image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/66658195-0d62-cc64-047f-f064b7936f02.jpg" alt="Guy Rottier image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/453ca41f-a34c-0097-7e9c-da339f847bf6.jpg" alt="Guy Rottier image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5e1d0723-35d5-6af1-8969-05e5723bbf13.jpeg" alt="Guy Rottier image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c2d55ab8-18d7-35d2-5b89-9ac0f98e3b1f.jpg" alt="Guy Rottier image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7de0748f-7f12-8a50-1779-6ba45ddf0a4f.jpg" alt="Guy Rottier image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/59ec887d-85bc-3321-48b5-ea43669d1826.jpg" alt="Guy Rottier image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/afbdd84a-c2ec-6927-b252-ccb48be7175c.jpg" alt="Guy Rottier image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e9e08b8b-a581-dcc3-678b-44fa2fa04efc.jpg" alt="Guy Rottier image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/bb7f4d18-8396-68d0-4bd8-a20cc7bcc30a.jpg" alt="Guy Rottier image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8b4bb544-dc96-36fb-d8b4-79b9554ced1f.jpg" alt="Guy Rottier image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d6269642-527f-a517-ffd7-b1965ae532cf.jpg" alt="Guy Rottier image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d31f4128-fb66-10b9-672a-d6fe1236786a.jpg" alt="Guy Rottier image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c95ada77-3812-c746-aff4-502a66d36117.jpg" alt="Guy Rottier image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/fef471c7-36e0-91b4-fb45-5b2af5abbf2d.jpg" alt="Guy Rottier image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/fbe6df3b-24b8-c9d3-4b0c-fef4c77c0c61.jpg" alt="Guy Rottier image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/966fd03a-dc54-bc34-11b7-2e818df8b747.jpg" alt="Guy Rottier image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/df667426-40db-29c1-026c-35d5cae70c09.jpg" alt="Guy Rottier image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/36833984-e0bc-4200-ccf4-34c29007c635.jpg" alt="Guy Rottier image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/fac3062e-97ba-b570-1742-9909c7cae4ce.jpg" alt="Guy Rottier image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/87a78fa8-d21e-7c5e-7013-d2147e94aa30.jpg" alt="Guy Rottier image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/80115715-3853-cf59-f0df-b94a47bfc915.jpg" alt="Guy Rottier image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5c6593e7-d703-abff-eeb9-8f8b26c33bad.jpg" alt="Guy Rottier image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/06cd442f-af68-795e-4d1d-dac3692a851a.jpg" alt="Guy Rottier image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/853affbe-e300-1b2f-90e8-260082525c30.jpg" alt="Guy Rottier image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c973177d-2b20-0602-bb78-b8e83b3e308a.jpg" alt="Guy Rottier image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a52090b1-1d4b-f92c-08be-a18a10172c7f.jpg" alt="Guy Rottier image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/54a40172-5140-950c-fbee-56eb120854c4.jpg" alt="Guy Rottier image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c7929171-40b1-5a5f-7b6d-24537028b48f.jpg" alt="Guy Rottier image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a0da15fb-7e35-36b2-bbf8-51e308007634.jpg" alt="Guy Rottier image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4bbbfe7e-a20d-beee-d7d3-c06cdbd363d3.jpg" alt="Guy Rottier image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7abb9422-7cf7-e59b-14a3-bbcc76f5c939.jpg" alt="Guy Rottier image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4d7726b6-3347-0b45-4157-e46e5c1d5595.jpg" alt="Guy Rottier image 36" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>36 images</span>
+    </footer>
+</body>
+</html>

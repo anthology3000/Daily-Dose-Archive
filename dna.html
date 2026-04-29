@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DnA - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1897</p>
+        <h1>DnA</h1>
+        <p class='description'>Daily Dose Monographic Images 1897 | DnA - Jinyun Quarries &quot;In 2021, the Beijing architect Xu Tiantian and her firm DnA_Design and Architecture were awarded a commission to develop new utilization concepts for the old and today abandoned stone quarries in the northern part of Jinyun County in Zhejiang Province. Located in direct proximity to Songyang, where Xu Tiantian has already very successfully realized revitalization projects for the rural area, which have received close international attention, are over 3000 disused small stone quarries that, until recently, were still mined manually. The nine stone quarries that have been worked on by Xu Tiantian and her team since then are located in a valley named Xiandu with an impressive natural landscape and bizarre volcanic rock formations ...</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/619f774c-6480-3ae6-3220-ee700dae001b.jpeg" alt="DnA image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/979daa9f-882d-83a9-ac8a-3d9b13180ee2.jpeg" alt="DnA image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9e4ee744-8c5c-0cc5-57f4-9c0faf070b8a.jpeg" alt="DnA image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/e62f08ba-4415-6994-4860-b698b9e17d35.jpeg" alt="DnA image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/f32cfbad-a895-ced3-5ffc-5246c798423a.jpeg" alt="DnA image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a183eb18-7c1c-2a6f-f1a8-506ca8a82ef2.jpg" alt="DnA image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/9e10db43-82db-1397-7393-195a06a04dbf.jpeg" alt="DnA image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7d3be149-fd64-1395-eb74-3a13c8e07c8f.jpeg" alt="DnA image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1495a2df-a6e2-1616-3906-f4377af4532a.jpeg" alt="DnA image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/43d54400-e92c-2b9b-aef8-e8e7e147758f.jpeg" alt="DnA image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/80692461-afb5-9a48-c7d1-8354b77b50fb.jpeg" alt="DnA image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/260727e9-805a-b0ba-6b31-0591d4dc260c.jpeg" alt="DnA image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0409fe6d-dcb5-211d-bbfc-440f47ca2f84.jpeg" alt="DnA image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c0736932-4c13-f414-0b02-7116a692ebf4.jpeg" alt="DnA image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1a07173a-9ae2-a1fe-6e14-991ddf4dc3ed.jpeg" alt="DnA image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/edb7d085-210a-1fda-b1ce-e993a04782a0.jpeg" alt="DnA image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/713348ee-cdc7-aec2-e293-7a1090e96f82.jpeg" alt="DnA image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/916d67ca-2163-29a6-6c67-eb6a3cfdf4dd.jpeg" alt="DnA image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a11a6a34-e39a-aac5-420c-1fc949156618.jpeg" alt="DnA image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5dd3425a-f5a9-84ae-2c66-252c7152b7a9.jpeg" alt="DnA image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e238bcdd-7cb8-94bb-31ac-9f82e18dcffe.jpeg" alt="DnA image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b8672876-6b1b-2e1d-29be-63fe6c9aeffa.jpeg" alt="DnA image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f1188c65-5c07-aa07-a0e2-fbbc5fe73d5b.jpeg" alt="DnA image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6a79ef8d-b2ad-7b00-58a0-7e7a7cc7bce8.jpeg" alt="DnA image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9fcdd500-e172-41b3-53f8-95fe66e3f186.jpeg" alt="DnA image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ee4c21c4-525d-8c20-19c0-983e7a051fc4.jpeg" alt="DnA image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7ac99d80-ad2e-4a9c-f9b8-b97742137b27.jpeg" alt="DnA image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/06bc2f1e-55fb-86f2-fa21-0cd7c1244d11.jpeg" alt="DnA image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e1c9102d-b3da-df0b-de15-c05d6594c519.jpeg" alt="DnA image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0da5d73d-2cd7-e7dd-5049-cc1edb98f63c.jpeg" alt="DnA image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/aad94348-192e-d371-f9a5-f7c92678af5b.jpeg" alt="DnA image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e66a8b64-a529-fa5c-8c57-456eb349ff1e.jpeg" alt="DnA image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a8c1aaea-4fb0-dfc8-23b8-38f2cd5f5d42.jpeg" alt="DnA image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5d1a4f45-96b3-46c6-4dd2-2a7c679d73b4.jpeg" alt="DnA image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d606728b-ea52-53e3-5530-26032c2524a1.jpeg" alt="DnA image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5d79508d-ca54-5ace-0bc0-de29a2846570.jpeg" alt="DnA image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ddc488ce-8901-04ec-b7f6-ac3967cbd664.jpeg" alt="DnA image 37" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>37 images</span>
+    </footer>
+</body>
+</html>

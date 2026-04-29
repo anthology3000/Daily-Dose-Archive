@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Super Dansk - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1759</p>
+        <h1>Super Dansk</h1>
+        <p class='description'>Daily Dose Monographic Images 1759 | Super Dansk Exhibition at the Utzon Center in Aalborg, 02.02.2023-05.11.2023 Craftsmanship in contemporary Danish architecture. Works by Hahn Lavsen, Hald &amp; Ravnborg, Johansen Skovsted Arkitekter, Jonathan Houser, Lynge Lynge Arkitekter, NOAA, Office Kim Lenschow, Panum &amp; Kappel, Peter Kjær Arkitekter, Reværk, Rex Skov Arkitekter, Jespersen Nødtvedt, Pihlmann Architects og Verna. Photography by Rasmus Hjortshøj. Thanks to Kim Rathcke Jensen and the Utzon Center.</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/030c4c53-7e77-33a7-2090-0c1a4d049380.jpg" alt="Super Dansk image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/62d5ce42-a3b3-c036-fe75-fb8557b3b3f6.jpg" alt="Super Dansk image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/639729a6-db20-3c7f-8c40-5c8a1f724485.jpg" alt="Super Dansk image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ba00ffec-332e-f507-44e8-bc1e424f68db.jpg" alt="Super Dansk image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/3c63779e-5a35-db90-8378-15f2f5a242a3.jpg" alt="Super Dansk image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c9b22253-fbd8-5ee0-caa0-08483254641a.jpg" alt="Super Dansk image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c713eb44-0add-44a3-b90f-67772cacf34d.jpg" alt="Super Dansk image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4e34ca9d-17bd-622d-bd3b-0f778622a116.jpg" alt="Super Dansk image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/aa149577-1fc1-7ce0-d736-4056264a5eb6.jpg" alt="Super Dansk image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0d2e5e69-7e6d-9891-2917-fa012ee17887.jpg" alt="Super Dansk image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/05001736-4aa3-adb8-d9c4-8880aace392a.jpg" alt="Super Dansk image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b71d8105-9c1b-407a-44d1-f17f9e79bff1.jpg" alt="Super Dansk image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/06b617fd-f75e-2776-5a06-b435bec1fcf6.jpg" alt="Super Dansk image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/ab9dc443-22a3-8d64-f845-f16519a257a7.jpg" alt="Super Dansk image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/701b399e-53ad-b73a-3dd5-924487ba45ca.jpg" alt="Super Dansk image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/47fc5a1d-eddd-d831-fb69-1999fd2abb9f.jpg" alt="Super Dansk image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d4e42fe0-eb4e-c261-cf4c-7be548847dfe.jpg" alt="Super Dansk image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4be1a8d4-8ab1-ad43-6348-1e393ac5d3bb.jpg" alt="Super Dansk image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0055c05a-e6ed-bb9d-f3a5-c02084a15f88.jpg" alt="Super Dansk image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d4ea31c6-f499-62c1-cec3-263cb8763d39.jpg" alt="Super Dansk image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b6d41db3-9d93-bb8e-3a07-7799d559c863.jpg" alt="Super Dansk image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9a2d03f2-b29a-754f-c549-b3a220beba8f.jpg" alt="Super Dansk image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c34bfe37-6a3e-288d-668d-d5d21732d442.jpg" alt="Super Dansk image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6f4fda4d-d132-f1c8-2a01-6244a9c75856.jpg" alt="Super Dansk image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ba18c80f-585b-4e20-6f31-a39142450f1e.jpg" alt="Super Dansk image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/58f5c86a-2328-c353-7740-8d0116ea7832.jpg" alt="Super Dansk image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5b003d3b-887c-4aad-c626-23a1c98d7625.jpg" alt="Super Dansk image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f3d55c1c-96f6-8d00-89a0-d27dc0438c51.jpg" alt="Super Dansk image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/33782eab-307b-02e9-86d0-53d9a4d97024.jpg" alt="Super Dansk image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ab71c73e-cbc9-7002-d71f-ff9ae9a0773f.jpg" alt="Super Dansk image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9d2d039e-6add-efd1-1fc6-12bba06b37dc.jpg" alt="Super Dansk image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/31b893f9-6fff-3a80-78e4-947830bc1ccc.jpg" alt="Super Dansk image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d737c715-c1d2-60da-c1b8-c121d23c03ba.jpg" alt="Super Dansk image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/47a8a791-58c9-2dc7-dc41-34a269a4930c.jpg" alt="Super Dansk image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/fc12fe90-66da-297b-7751-63c0787004f0.jpg" alt="Super Dansk image 35" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>35 images</span>
+    </footer>
+</body>
+</html>

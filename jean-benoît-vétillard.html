@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jean-Benoît Vétillard - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1830</p>
+        <h1>Jean-Benoît Vétillard</h1>
+        <p class='description'>Daily Dose Monographic Images 1830 | Jean-Benoît Vétillard Photography by Giaime Meloni. Thanks to Daniele Sciarretta.</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7c4ea8be-c66d-92ef-801f-09f1fe76340d.jpg" alt="Jean-Benoît Vétillard image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8bbcf8a4-897f-3fc7-24b7-b5103f47c68d.jpg" alt="Jean-Benoît Vétillard image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a32978fc-56b7-9721-98c7-fb92675e476a.jpg" alt="Jean-Benoît Vétillard image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ff098089-0fd7-b4e5-cc3e-5b9a463c5a5e.jpg" alt="Jean-Benoît Vétillard image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/603c670f-206f-21db-7010-500eef0fbb00.jpg" alt="Jean-Benoît Vétillard image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/cc77192f-ca73-3dd7-5465-21efcc8d2b37.jpg" alt="Jean-Benoît Vétillard image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/af5e6a9a-f70f-789c-4ab3-92da5226bf24.jpg" alt="Jean-Benoît Vétillard image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b8a1d566-1b28-1d3b-0f05-d3703030df0e.jpg" alt="Jean-Benoît Vétillard image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e2de30f0-52ca-15fa-0ed2-7001d5e7edf9.jpg" alt="Jean-Benoît Vétillard image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e4543f55-33bd-2136-ada3-6941f6c1da9f.jpg" alt="Jean-Benoît Vétillard image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/43ca72d8-be32-3897-4c66-370555b50ceb.jpg" alt="Jean-Benoît Vétillard image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/15739c28-e05f-6413-4c21-e4528c0fc72e.jpg" alt="Jean-Benoît Vétillard image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/58475326-f48c-ade8-60eb-827d5688154b.jpg" alt="Jean-Benoît Vétillard image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2b3d2eba-303c-7d8b-89a5-6686b2f9736d.jpg" alt="Jean-Benoît Vétillard image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/36d2a34e-c36a-b784-f030-ecd2d20ba98a.jpg" alt="Jean-Benoît Vétillard image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/36444317-8060-f114-07d3-ae9608508a39.jpg" alt="Jean-Benoît Vétillard image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0d33a066-d1a3-8cf5-bba8-d78a309f495a.jpg" alt="Jean-Benoît Vétillard image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/f4d4546c-8dbd-2b2e-421e-3b421c73b9a4.jpg" alt="Jean-Benoît Vétillard image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7ecc651e-3556-51e9-fad1-e50eb0151a52.jpg" alt="Jean-Benoît Vétillard image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d3671ad7-493d-50bb-a152-cc268ab9be68.jpg" alt="Jean-Benoît Vétillard image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/967b8ae1-2606-a1e9-98b9-ef274f5d66d8.jpg" alt="Jean-Benoît Vétillard image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/23831495-b020-c1b2-04be-82d0bab8ba4b.jpg" alt="Jean-Benoît Vétillard image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a45951e3-14b6-e3b2-36f6-6bdc12658ea9.jpg" alt="Jean-Benoît Vétillard image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2c08e995-52d8-3bf0-780e-23c3ccda004e.jpg" alt="Jean-Benoît Vétillard image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/acc9e256-84dc-c28e-1033-74dee34220e3.jpg" alt="Jean-Benoît Vétillard image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e6c83252-3497-d73c-bcdb-e3cc9958eb6d.jpg" alt="Jean-Benoît Vétillard image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/6cc299bd-3c42-96ab-6269-e8a09b625d3f.jpg" alt="Jean-Benoît Vétillard image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/01671d82-0d03-c9e9-6589-7f7ce3f7bf35.jpg" alt="Jean-Benoît Vétillard image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/2e3a1e9b-133f-23a9-bf37-d9f81ab21263.jpg" alt="Jean-Benoît Vétillard image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9d73bab0-4194-ad42-77d9-e9bb7053bf03.jpg" alt="Jean-Benoît Vétillard image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/fcd3d2a5-277f-fa7a-0318-db2866f4a0f9.jpg" alt="Jean-Benoît Vétillard image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2dc4f091-b466-d72f-daf6-04365b0f94b6.jpg" alt="Jean-Benoît Vétillard image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c3e19f16-0e35-291f-5757-f687510316e2.jpg" alt="Jean-Benoît Vétillard image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/851f1d84-a64e-2109-e439-f5b440aff6e2.jpg" alt="Jean-Benoît Vétillard image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f52bd213-a74b-cd80-322d-20bc9353f9f0.jpg" alt="Jean-Benoît Vétillard image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ae1c6b63-4f5c-c75c-d46f-1b703bca0b8d.jpg" alt="Jean-Benoît Vétillard image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b9a3b990-6971-a181-0504-b0f91f26bc6e.jpg" alt="Jean-Benoît Vétillard image 37" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/80ae948b-f1f9-7740-3ff0-f41e44eddf9f.jpg" alt="Jean-Benoît Vétillard image 38" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/87d7dd71-3121-1185-823b-43ce474ec62f.jpg" alt="Jean-Benoît Vétillard image 39" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/afe95928-76c9-e161-a964-8a9e8cd5d418.jpg" alt="Jean-Benoît Vétillard image 40" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/05a25634-9818-7f05-7734-8668c1f2dbe9.jpg" alt="Jean-Benoît Vétillard image 41" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2acfc31e-3deb-662e-f1df-e98315faa71a.jpg" alt="Jean-Benoît Vétillard image 42" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/836c555d-857e-e914-9a12-0e3e850c7f2d.jpg" alt="Jean-Benoît Vétillard image 43" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b1c5bdf9-ebdd-11b7-6a6e-605e0fbc2050.jpg" alt="Jean-Benoît Vétillard image 44" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/853dffc3-c0c8-3b55-39ce-db4d1a4c8c75.jpg" alt="Jean-Benoît Vétillard image 45" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f412b646-97e5-9632-2742-afa3756f13a2.jpg" alt="Jean-Benoît Vétillard image 46" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/dc165dfc-4f0b-2a34-087c-81ef4db385f3.jpg" alt="Jean-Benoît Vétillard image 47" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a2a2404a-67ee-75fa-1943-8eb552347ebb.jpg" alt="Jean-Benoît Vétillard image 48" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/88a7c285-d5a0-2d5d-3c8d-44250dc8f81f.jpg" alt="Jean-Benoît Vétillard image 49" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f4a7eb4d-5b85-6f7f-b4a8-28ab9e54d438.jpg" alt="Jean-Benoît Vétillard image 50" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e46a5219-9d40-9650-67a0-6d8bf9796980.jpg" alt="Jean-Benoît Vétillard image 51" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/190cf138-5c3f-2d10-5f79-59b2e2c90bf9.jpg" alt="Jean-Benoît Vétillard image 52" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8ae43f9e-5616-2873-ad18-e793a5485884.jpg" alt="Jean-Benoît Vétillard image 53" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>53 images</span>
+    </footer>
+</body>
+</html>

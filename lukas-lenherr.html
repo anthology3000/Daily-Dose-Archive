@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lukas Lenherr - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1765</p>
+        <h1>Lukas Lenherr</h1>
+        <p class='description'>Daily Dose Monographic Images 1765 | Lukas Lenherr Second project in collaboration with Salome Gutscher. Photography by Florian Amoser.</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a8432c4f-748c-951f-8173-5f399916d12f.jpeg" alt="Lukas Lenherr image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b17ad41a-9cdc-eca8-cfbb-4460a6005d2a.jpeg" alt="Lukas Lenherr image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/774055c0-348d-065a-56eb-12ce9dff4285.jpeg" alt="Lukas Lenherr image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7b91cfcc-52cf-c679-1cb8-7c65fa1ce1b4.jpeg" alt="Lukas Lenherr image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/bf8bddf6-58ad-f900-6b64-379487a44445.jpeg" alt="Lukas Lenherr image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b6350372-2ba5-5889-f9d4-e8aa03796306.jpeg" alt="Lukas Lenherr image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0856e6e7-bf11-d376-150c-a2d5d8c6ced2.jpeg" alt="Lukas Lenherr image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/74fc1187-44ae-996d-9c55-c5f2881ab0db.jpeg" alt="Lukas Lenherr image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6a44d6d3-4c34-655d-f65d-5f9b2226583f.jpeg" alt="Lukas Lenherr image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9c7d275b-0ae2-d931-6f1a-4a34ec923445.jpeg" alt="Lukas Lenherr image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5e5b5e71-b5d3-7c79-4795-d42593d99c4a.jpeg" alt="Lukas Lenherr image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/528e7cf9-b641-4bec-50d7-6adb8816201e.jpeg" alt="Lukas Lenherr image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a75c3662-1c2c-9164-37e2-48a2df74f593.jpeg" alt="Lukas Lenherr image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c11c5b08-4de2-037a-5067-fe4f85270f32.jpeg" alt="Lukas Lenherr image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/363da12d-b57e-927b-0974-f30f64299d7e.jpeg" alt="Lukas Lenherr image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2077ba0f-ff38-5362-3ede-c71b2e0d9c3a.jpeg" alt="Lukas Lenherr image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/66947bd6-0d05-e56e-1dd8-c71d94d271a5.jpeg" alt="Lukas Lenherr image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/28b3a309-b70d-2932-a726-9db0a2776571.jpeg" alt="Lukas Lenherr image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/b65e5505-4bd6-4d1f-74ce-3b095962d1fb.png" alt="Lukas Lenherr image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5c9891f1-2f38-4747-9c38-342be89d5342.png" alt="Lukas Lenherr image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f5a3fa12-604b-830a-849e-74ec5d7176a9.jpeg" alt="Lukas Lenherr image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a0056ee6-cbe1-2590-f6c8-c2802e2827fc.jpeg" alt="Lukas Lenherr image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3e7eefb0-f070-30f8-be28-65e9baf93587.jpeg" alt="Lukas Lenherr image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c1a8ee6e-1bf3-a64b-76ff-25873c5b4f70.jpeg" alt="Lukas Lenherr image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ff598a16-2d54-3b09-5141-2da8e5ffce87.jpeg" alt="Lukas Lenherr image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6f78a453-647b-58fe-1a79-c7e9ae175173.jpeg" alt="Lukas Lenherr image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/717bc0e7-1ece-be2a-376d-3636a98aafab.jpeg" alt="Lukas Lenherr image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/28c1a369-62a4-ea4a-06c4-14a5f3871e54.jpeg" alt="Lukas Lenherr image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a91e8b2e-5b7b-7d8a-5633-361563516355.jpeg" alt="Lukas Lenherr image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e63dcb15-b48f-16f8-b1be-ae8c6a048d0b.jpeg" alt="Lukas Lenherr image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/48b0c080-179c-f559-3103-cb62ef8b4e41.jpeg" alt="Lukas Lenherr image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/7a2648f4-1416-2ce7-218d-a347e3ccabcb.jpeg" alt="Lukas Lenherr image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e0aff4b2-5ccf-6ed3-7f9f-f1cbce3c79a7.jpeg" alt="Lukas Lenherr image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0503c174-9a09-766f-8c22-8c420e24752b.jpeg" alt="Lukas Lenherr image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e8b3c9c9-b5bd-adb0-2051-8b1e987a5ab0.jpeg" alt="Lukas Lenherr image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d5d5f5a0-433a-2455-37be-917b13b95e24.jpeg" alt="Lukas Lenherr image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8cbe5c97-d492-315f-97a9-e73d98bd4945.jpeg" alt="Lukas Lenherr image 37" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/fc02c74e-a757-2fed-3ea5-0da98f849b8c.jpeg" alt="Lukas Lenherr image 38" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/07299530-7754-7c67-7af2-f39e05c09536.jpeg" alt="Lukas Lenherr image 39" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/37382ed1-ecfe-56b9-288b-1974864cd743.jpeg" alt="Lukas Lenherr image 40" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4e70de6a-bdfb-1be7-0cc1-20f0ecce87be.jpeg" alt="Lukas Lenherr image 41" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d7e87bdd-6cad-e2f5-2287-25de5694cad1.jpeg" alt="Lukas Lenherr image 42" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/81e20bbf-1fc5-28aa-602d-4f2ec99e3762.jpeg" alt="Lukas Lenherr image 43" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/92a3937e-40f9-fb16-7b4d-a91cecca4b2f.jpeg" alt="Lukas Lenherr image 44" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9133819a-ec2d-5c69-55d3-4665e80f401d.jpeg" alt="Lukas Lenherr image 45" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f4cec9f5-771c-e484-6b70-636f971009ec.png" alt="Lukas Lenherr image 46" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/872e40ae-0607-7dcd-3ab5-725f05f421f8.png" alt="Lukas Lenherr image 47" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/60a57d3e-568f-867d-ddaa-5223206ebea2.png" alt="Lukas Lenherr image 48" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>48 images</span>
+    </footer>
+</body>
+</html>

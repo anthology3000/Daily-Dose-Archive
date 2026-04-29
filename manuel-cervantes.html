@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manuel Cervantes - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1934</p>
+        <h1>Manuel Cervantes</h1>
+        <p class='description'>Daily Dose Monographic Images n°1934 | Manuel Cervantes First project in collaboration with Ángel García. Photography by César Béjar, Rafael Gamo.</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/fafc0668-d169-8791-59d5-c6eed9a51e32.jpeg" alt="Manuel Cervantes image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5d5756e9-9cb7-c1e2-e014-89f927f796f9.jpeg" alt="Manuel Cervantes image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0987ee27-8564-7b00-7be9-4eec05849570.jpeg" alt="Manuel Cervantes image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d4856f9a-9c2f-0a1d-159a-354cb13e110c.jpeg" alt="Manuel Cervantes image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/316c7f9f-57a2-e1af-9030-3fe5a159c6e9.jpeg" alt="Manuel Cervantes image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0311f889-b947-5e93-07be-4dd42dd0ba4d.jpeg" alt="Manuel Cervantes image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9babbf7a-39fb-1289-124b-454638a5d2df.jpeg" alt="Manuel Cervantes image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e15aa3e0-6fbe-0486-6062-579498ee3964.jpeg" alt="Manuel Cervantes image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/33cdec3e-d574-c87c-9264-0ffc0c200fee.jpeg" alt="Manuel Cervantes image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/027cad7d-734c-7482-1637-725790e33599.jpeg" alt="Manuel Cervantes image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/47ac84a8-e649-e72e-7bb6-0d2e8e124186.jpeg" alt="Manuel Cervantes image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3be13860-648c-ac50-652d-27126a6c07d2.jpeg" alt="Manuel Cervantes image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1dd51518-09b6-aadf-377e-a6e8c60bba7f.jpeg" alt="Manuel Cervantes image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/46aaa5df-0266-6df6-8aa9-58c48d7f35cd.jpeg" alt="Manuel Cervantes image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d03e92e5-1e0f-9d40-a8e3-73ff2a41bf0c.jpeg" alt="Manuel Cervantes image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ff8c8c63-8073-919b-644a-0498ce1d3aa7.jpeg" alt="Manuel Cervantes image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5795ea1c-5a25-c2ce-8d3d-769e1467daa7.jpeg" alt="Manuel Cervantes image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8b4d358a-4f91-cac6-dc88-dbdc7665887c.jpeg" alt="Manuel Cervantes image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f989a9d2-94d8-9e2a-bae3-d1a9a805213c.jpeg" alt="Manuel Cervantes image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5ab0e2f7-56e3-d267-ee51-3924e536a06a.jpeg" alt="Manuel Cervantes image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/991c6d0e-e7ae-ab92-b2fc-5816265ddad9.jpeg" alt="Manuel Cervantes image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c7a92a77-a73c-a59b-8e0f-d55c2434bbc0.jpeg" alt="Manuel Cervantes image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/341b81f1-5b36-f69f-7382-a5d38bd88bbf.jpeg" alt="Manuel Cervantes image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/fbdd96f6-084a-2bc0-6fc1-65189646b724.jpeg" alt="Manuel Cervantes image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/410a3cb1-61de-8db6-48ad-baa78ed2798a.jpeg" alt="Manuel Cervantes image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e53f359c-ea1e-349b-2caa-9bb22072ea6e.jpeg" alt="Manuel Cervantes image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/16e0b480-0eb8-4e4d-84dc-1f590a1f3b5a.jpeg" alt="Manuel Cervantes image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3d0938ac-9682-c1be-7dc3-e6b26ea8e2f1.jpeg" alt="Manuel Cervantes image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4a9bde97-b007-251c-3492-9ec23913e249.jpeg" alt="Manuel Cervantes image 29" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/ca36449c-92dc-47ce-be7f-da8b7d6b6bfc.jpeg" alt="Manuel Cervantes image 30" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/4140f7cf-1942-e288-b61f-02ec54b70fe0.jpeg" alt="Manuel Cervantes image 31" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/2126e638-f286-3a64-f63f-5927a4a45841.jpeg" alt="Manuel Cervantes image 32" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/092de125-eb1a-0433-1fd9-de3e98ca8d3b.jpeg" alt="Manuel Cervantes image 33" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/65fbcd34-19a0-6229-7ea7-ffccc6ef1e61.jpeg" alt="Manuel Cervantes image 34" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/da8d61d1-9ace-47e1-deb0-063f89d24369.jpeg" alt="Manuel Cervantes image 35" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0fceb3c6-e3df-d4b8-ddff-55158ecd59b6.jpeg" alt="Manuel Cervantes image 36" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/476b6731-9f5c-4fc6-5bb4-b48d7ac03349.jpeg" alt="Manuel Cervantes image 37" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/f34cd6a3-8f65-89a2-e762-9c109b2a1832.jpeg" alt="Manuel Cervantes image 38" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>38 images</span>
+    </footer>
+</body>
+</html>

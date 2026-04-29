@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Maison de Thé - Interfaces Résilientes - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1876</p>
+        <h1>La Maison de Thé - Interfaces Résilientes</h1>
+        <p class='description'>Daily Dose Monographic Images 1876 | La Maison de Thé - Interfaces Résilientes “Meanwhile let us have a sip of tea. The afternoon glow is brightening the bamboos, the fountains are bubbling with delight, the soughing of the pines is heard out in our kettle. Let us dream of evanescence, and linger in the beautiful foolishness of things.” Extract from ‘The Book of Tea’&quot; Charlotte Perriand, La Maison de Thé, Paris, 1993 &quot;Charlotte Perriand read ‘The Book of Tea’ while she lived in Japan and Vietnam during the II War World. Both the book and the years of exile had a huge impact on her ideas and her design skills. Long time after her return to France in 1946 she was commissioned by her friend Hiroshi Teshigaharato design a Teahouse to be part of the Japanese Cultural Festival held in Paris i...</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/98ba0c81-928b-de67-298b-9ac9dca8589b.jpg" alt="La Maison de Thé - Interfaces Résilientes image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a3a7e528-e854-d58c-e8cb-f513c7a8126d.jpg" alt="La Maison de Thé - Interfaces Résilientes image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/806a30b3-ab8a-0625-878d-887bad11b27f.jpg" alt="La Maison de Thé - Interfaces Résilientes image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/e5d16ace-4792-7c20-e0e9-12ee71098bf6.jpg" alt="La Maison de Thé - Interfaces Résilientes image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/d0495f52-32da-1845-f637-7167e9a13a5f.jpg" alt="La Maison de Thé - Interfaces Résilientes image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/c8912ed1-d0cb-8475-49ed-fa8c3313c57d.jpg" alt="La Maison de Thé - Interfaces Résilientes image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/5d190506-b294-1077-77f8-fa6754751e04.jpg" alt="La Maison de Thé - Interfaces Résilientes image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0be1abd2-e567-7e5f-4ed3-db0d431d1aa1.jpg" alt="La Maison de Thé - Interfaces Résilientes image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0e94130c-6a26-c143-caba-c86318d1f861.jpg" alt="La Maison de Thé - Interfaces Résilientes image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/1d8f2c0e-4529-f3aa-a464-d42e43720a05.jpg" alt="La Maison de Thé - Interfaces Résilientes image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/0bfcfe9a-e6cf-8866-ae96-08d09be222a0.jpg" alt="La Maison de Thé - Interfaces Résilientes image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/002ae3ab-2709-d861-585b-f91a709b33f4.jpg" alt="La Maison de Thé - Interfaces Résilientes image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/481ecff4-f6f3-653d-ce89-445c6c7c4f7f.jpg" alt="La Maison de Thé - Interfaces Résilientes image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/3c532c41-a8a7-1ba5-69f1-a9e449431f7b.jpg" alt="La Maison de Thé - Interfaces Résilientes image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a3c8ad57-ad83-de9b-bc30-f3731acf15d4.jpg" alt="La Maison de Thé - Interfaces Résilientes image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/6d894b37-4ed6-20b8-1715-98da985386e6.jpg" alt="La Maison de Thé - Interfaces Résilientes image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/0237e02f-3095-e9e8-3680-6f33c48cd99f.jpg" alt="La Maison de Thé - Interfaces Résilientes image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9b58b6ae-0488-7f58-91e5-c7acd3fcd94b.jpg" alt="La Maison de Thé - Interfaces Résilientes image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/9ae365fc-a3af-02d5-f4e1-48b8ed692280.jpg" alt="La Maison de Thé - Interfaces Résilientes image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/73657e72-3403-993d-d964-a711bc955050.jpg" alt="La Maison de Thé - Interfaces Résilientes image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/a6290455-ce2c-c27e-790c-ec3173c5c780.jpg" alt="La Maison de Thé - Interfaces Résilientes image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/863d37e4-68d1-f753-f6ab-208ba159a744.jpg" alt="La Maison de Thé - Interfaces Résilientes image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/10e915f8-0326-c340-f67d-b1975f7992dc.jpg" alt="La Maison de Thé - Interfaces Résilientes image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/10026d77-c504-6a5f-b1c7-5a9756b2dedd.jpg" alt="La Maison de Thé - Interfaces Résilientes image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/725fed07-c2da-1865-dcac-7858c8dc9d2b.jpg" alt="La Maison de Thé - Interfaces Résilientes image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/8dc5249f-5a5c-de63-c7ac-b8a3d90eb845.jpg" alt="La Maison de Thé - Interfaces Résilientes image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/images/452cdd01-9011-9577-04d0-f080319932f3.jpg" alt="La Maison de Thé - Interfaces Résilientes image 27" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/5e7afdb2-aaa5-3602-ee74-8a939585ddf9.jpg" alt="La Maison de Thé - Interfaces Résilientes image 28" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://mcusercontent.com/6fd7652f439ea5b54b9d01da7/_compresseds/1f9bb9e9-8f48-20ab-366f-9e6ad0de9662.jpg" alt="La Maison de Thé - Interfaces Résilientes image 29" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>29 images</span>
+    </footer>
+</body>
+</html>

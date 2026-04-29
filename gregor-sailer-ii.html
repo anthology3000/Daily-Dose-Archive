@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gregor Sailer - II - Architecture Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --ink: #1a1814; --paper: #f5f2ed; --accent: #8b6f47; --muted: #9e9890; --rule: #d8d3cb; }
+        body { background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; font-weight: 300; min-height: 100vh; }
+        header { border-bottom: 1px solid var(--rule); padding: 2.5rem 4rem; }
+        .site-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 0.85rem; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 5rem 4rem 8rem; }
+        .eyebrow { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+        h1 { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.4rem, 5vw, 4.2rem); font-weight: 300; line-height: 1.1; margin-bottom: 2.5rem; max-width: 22ch; }
+        .description { font-size: 1rem; line-height: 1.75; color: #4a4640; max-width: 60ch; margin-bottom: 4rem; border-left: 2px solid var(--accent); padding-left: 1.5rem; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+        figure { overflow: hidden; background: var(--ink); }
+        figure.hero { grid-column: 1 / -1; }
+        figure img { width: 100%; height: auto; display: block; transition: opacity 0.3s ease; }
+        figure img:hover { opacity: 0.9; }
+        footer { border-top: 1px solid var(--rule); padding: 2rem 4rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .credit { font-size: 0.7rem; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+        @media (max-width: 640px) {
+            header, main, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+            figure.hero { grid-column: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header><a href="index.html" class="site-name">Architecture Archive</a></header>
+    <main>
+        <p class="eyebrow">Daily Dose 1300</p>
+        <h1>Gregor Sailer - II</h1>
+        <p class='description'>Daily Dose From now to your death 1300 | Gregor Sailer - The Potemkin Village &quot;According to legend, the phrase »Potemkin village« can be traced back to the Russian field marshal Prince Grigory Aleksandrovich Potemkin. In 1787, the minion of Catherine the Great purportedly had entire villages erected as painted façades along the paths of her travels to the recently conquered Crimean territory in an effort to veil the true, run-down face of the region. Following Closed Cities (Kehrer 2012), Gregor Sailer’s new project once again presents actual architectural manifestations driven by political, military, and economic motives: combat training centers in the USA and Europe, faithful replicas of European cities in China, and vehicle test cities in Sweden. And finally, a classical Potemkin vil...</p>
+        <div class="gallery">
+            
+        <figure class="hero">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/7223295e-373e-41af-bbb0-3c5cdb88f1e5.jpg" alt="Gregor Sailer - II image 1" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/73e4a95d-0a0b-4673-b0b8-610a8026706c.jpg" alt="Gregor Sailer - II image 2" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/a8515e0d-f10a-46d7-830f-6a58e48b259c.jpg" alt="Gregor Sailer - II image 3" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/72f473bd-0842-45be-998d-fd2a5253a3e5.jpg" alt="Gregor Sailer - II image 4" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/8d28bacf-beb3-4ae6-8d7d-5f0b6c4ccd6b.jpg" alt="Gregor Sailer - II image 5" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/12c0dc31-62b6-4d84-a899-2e72d9c8dc77.jpg" alt="Gregor Sailer - II image 6" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/9e1d79eb-e288-4193-9953-8842186968c1.jpg" alt="Gregor Sailer - II image 7" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/c6f7d761-b98a-465d-9045-4b8350eeaa7d.jpg" alt="Gregor Sailer - II image 8" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/4aaeaddc-250f-454e-a6b2-8e90b1201b94.jpg" alt="Gregor Sailer - II image 9" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/df61c510-ecc6-46db-bab3-f8d11de01180.jpg" alt="Gregor Sailer - II image 10" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/0e32fa60-d256-4b20-ab0c-09b87addf016.jpg" alt="Gregor Sailer - II image 11" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/026e4f25-c5e4-4977-9fab-ca5e11dd1951.jpg" alt="Gregor Sailer - II image 12" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/6286cbc0-dd41-417c-a288-5b965dc85415.jpg" alt="Gregor Sailer - II image 13" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/99bf0093-1601-453c-8ecb-b22719d47128.jpg" alt="Gregor Sailer - II image 14" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/21cb3879-c6e5-4219-bd85-b30a7a12db89.jpg" alt="Gregor Sailer - II image 15" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/e5b05fe4-d8b0-4681-b6f5-4317924baa93.jpg" alt="Gregor Sailer - II image 16" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/b3f50c19-dd29-4afc-8b41-a7f0d6a2b590.jpg" alt="Gregor Sailer - II image 17" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/c00caa40-22a9-47db-93c3-e8cf2f371963.jpg" alt="Gregor Sailer - II image 18" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/e0d33cb7-9f27-479f-95e7-a44a83f5f6b4.jpg" alt="Gregor Sailer - II image 19" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/338b3992-6005-459b-810a-0b9eea6c59a5.jpg" alt="Gregor Sailer - II image 20" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/4aa8a4fb-dc7a-467d-98f0-643ccdcbd8a9.jpg" alt="Gregor Sailer - II image 21" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/050f3b4e-1008-48d1-88d7-78801520edca.jpg" alt="Gregor Sailer - II image 22" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/89ed8a17-9add-49ea-a071-e00be26378ae.jpg" alt="Gregor Sailer - II image 23" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/7bd86b91-7f69-4255-805c-449e34885b2d.jpg" alt="Gregor Sailer - II image 24" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/628834b1-1cad-46de-b0af-d8cbc4150d57.jpg" alt="Gregor Sailer - II image 25" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/e6fa1ca3-2030-4c9c-96ef-f0fd0e4d29ff.jpg" alt="Gregor Sailer - II image 26" loading="lazy" />
+        </figure>
+        <figure class="secondary">
+            <img src="https://gallery.mailchimp.com/6fd7652f439ea5b54b9d01da7/images/766929a3-01c5-4aa1-8046-7818b130ea96.jpg" alt="Gregor Sailer - II image 27" loading="lazy" />
+        </figure>
+        </div>
+    </main>
+    <footer>
+        <span>Architecture Archive</span>
+        <p class="credit">Images sourced from the Daily Dose newsletter by Raphaël Kadid. All image rights belong to their respective photographers and architects.</p>
+        <span>27 images</span>
+    </footer>
+</body>
+</html>
